@@ -6,6 +6,6 @@
         <circle cx="530" cy="180" r="52" fill="none" stroke="#7adfff" stroke-width="3"/>
         <text x="530" y="190" text-anchor="middle" fill="#f6c453" font-family="Inter, sans-serif" font-size="28" font-weight="700">$1</text>
   <text x="40" y="250" fill="#f3f7fb" font-family="Inter, sans-serif" font-size="30" font-weight="700">SoFi Earn</text>
-  <text x="40" y="300" fill="#7adfff" font-family="Inter, sans-serif" font-size="24" font-weight="700">Deposit token</text>
+  <text x="40" y="300" fill="#7adfff" font-family="Inter, sans-serif" font-size="24" font-weight="700">APY 4.40%</text>
   <text x="40" y="344" fill="#b7c6da" font-family="Inter, sans-serif" font-size="14">Not a SoFi product photo or logo</text>
 </svg>

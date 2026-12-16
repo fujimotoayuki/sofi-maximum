@@ -35,4 +35,9 @@
 ## 追記（2026-12-16）
 - **ESG評価**: MSCI、Sustainalytics、S&PのESGスコアは、今回も公開ページから読めなかった（Morningstarのサステナビリティのページは中身が読めない）。サステナビリティ報告書は2025年版（Corporate Responsibility Report）の存在を確認したが、本文は取得できなかった。2026年版は未確認。
 - **日本のメディア**: 日経会社情報DIGITALに銘柄ページがあり、株探は決算のたびに報じている（呼び方は「ソーファイ」）。詳しくは19の11章。
-- **CEOのインタビュー "Tough Questions"** の要点は 18 の8章。文字起こし全文は著作権のため載せていない。動画は https://www.youtube.com/watch?v=bHyOnMaQN7I 。
+- **CEOのインタビュー "Tough Questions"** の文字起こしを取得した（18の8章、`_yt_tough_questions_transcript.txt`）。
+
+## 追記（2026-12-17、第3版）
+- ESG格付け: MSCIとSustainalyticsのSoFiのスコアは、今回も**無料で読める一次ソースが見つからなかった**（Morningstarのページは取得エラー。"Highest Controversy Level" の欄があることだけ確認）。2024年版のESGレポートは2025-08-04に公表（MarketScreener）。2026年版の報告書は未確認。
+- 論争: Muddy Watersの空売り（28）、Citizens Bankの引き抜き訴訟（13）、Forbesの "Wall Street Pariah" 特集。
+- 特許: Justiaに載るSoFi（Social Finance, Inc. dba SoFi）の公開出願の例は "Training Machine Learning Models with Fairness Improvement"（US20240403952、2024-12-05公開、審査の公平性を改善するML）と "Automatic Prioritization of Disparate Feed Content"（US20240161150、アプリのカードの並び替え）。商標は約90件（TrademarkElite）。"SOFI" の新しい出願（シリアル99471639）が2026-10-20に公告（https://www.trademarkelite.com/trademark/trademark-detail/99471639/SOFI ）。

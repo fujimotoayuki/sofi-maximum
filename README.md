@@ -2,7 +2,7 @@
 
 SoFi Technologies（$SOFI）の非公式ファンサイトです。公式サイトではなく、提携も承認もありません。投資助言でもありません。
 
-数字、引用、日付は 2026-12-16 時点の調査資料だけを使っています。チャートは `data/` の CSV と JSON を `js/data.js` に埋め込んだものです。
+数字、引用、日付は 2026-12-16 および 2026-12-17 時点の調査資料だけを使っています。チャートは `data/` の CSV と JSON を `js/data.js` に埋め込んだものです。
 
 ## ページ
 
@@ -10,12 +10,18 @@ SoFi Technologies（$SOFI）の非公式ファンサイトです。公式サイ�
 |---|---|
 | `index.html` | ホーム。見出しのKPI |
 | `executive.html` | 経営者向けサマリー |
+| `short.html` | 空売り論争。主張、反論、その後の開示 |
 | `financials.html` | 売上、会員、商品、EPS、預金などのチャート |
+| `credit.html` | 償却率の履歴と2026年の証券化 |
 | `earnings.html` | 2021年からの決算と、決算日の株価 |
 | `products.html` | 商品名ごとのカタログ。金利、手数料、図版 |
+| `press.html` | 2026年の発表 |
 | `competitors.html` | 17銘柄のバリュエーション |
 | `consumer.html` | 評価と苦情 |
+| `community.html` | 掲示板と日本語の投稿 |
 | `sentiment.html` | アナリスト、空売り、Form 4 |
+| `analysts.html` | レーティングの変化とオプション |
+| `holders.html` | 役員報酬、機関投資家、ETF、Form 144 |
 | `ceo.html` | Anthony Noto の発言 |
 | `careers.html` | 従業員と報酬 |
 | `stadium.html` | SoFi Stadium とブランド |

@@ -22,3 +22,10 @@
 
 ## 4. Webとアプリの露出
 - 16_alt_data.md を参照。
+
+## 追記（2026-12-17、第3版）
+- **スタジアムの契約総額**: 2019年の報道では "20年で約$400M" とされたが、Sports Business Journalが確認した書類では**2020〜2040年の命名権とスポンサー関連の支払いの合計は$625M**（広告、ホスピタリティなども含む。単純平均で年約$31.25M）（girodoesporte 2026-11-06 https://girodoesporte.com/sofi-paid-for-a-625-million-stadium-fifa/ ）。Forbesは "年$25M超の20年契約" と記載。
+- FIFAワールドカップ中は "Los Angeles Stadium"。Levi'sは覆われたロゴを逆手に取ったSNS施策で話題に。SoFiの対応は報じられていない。
+- **Super Bowl LXIは2027-02-14（日）にSoFi Stadiumで開催**（NFL.com）。公式イベントはLA一帯で**2027-02-08〜14**（NFL 2026-12-03）。LA Timesは "SoFi Stadium初の本格的なSuper Bowl" と報道（2026-09-06）。
+- Instagramのフォロワーは249,818（3か月で+8.9%、AltIndex 2026-12-16）。
+- Newsroomの施策: Vivian Tu、Notre DameのSoFi Creator Lab、SoFi Gives、Smart Money Social Club、Kelsea Ballerini×CMA。

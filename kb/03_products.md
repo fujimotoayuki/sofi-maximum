@@ -72,3 +72,10 @@
 | クレジットカード | Unlimited 2%（年会費なし） | Citi Double Cash 2%、Wells Fargo Active Cash 2% |
 | 投資 | 株・ETFの売買手数料$0、オプション$0、ロボアドバイザーの手数料0.25%（clearmoneyguide） | Robinhood $0、Wealthfront 0.25% |
 - 出典: NerdWallet、Bankrate（https://www.bankrate.com/banking/sofi-bank-review/ ）、financeradar、sofi.com、Similarwebのアプリ説明（Plusの4.70%）。日付はすべて2026年12月。
+
+## 追記（2026-12-17、第3版）
+- **公式の金利・条件は27_product_rates_live.md に確認日つきでまとめた**（預金3.30%／ブースト+1.10%で4.40%（プロモは2027-12-31まで）／Plus 4.70%／当座0.50%、個人ローン6.49〜35.49%、学生ローン借り換えの返済例、住宅ローンとHELOCの手数料免除、画像素材のライセンス）。
+- 第2版の食い違い（新規会員の上乗せ0.90%か1.10%か）は、sofi.comで**1.10%（基本3.30%＋1.10%＝4.40%）**と確認。0.90%は古い情報か別の基準（financeradar）。
+- 新しく加わったもの: **Prudentialの定期生命保険SimplyTerm**（2026-10-21）、**SoFi Coachで注文まで**（2026-11-18）、**SoFi BankのFICO Preferred Program参加**（2026-12-01）、SoFi Tech Solutions×Orbi×Mastercardのメキシコの暗号資産連動カード（2026-10-08）。2026年の発表の一覧は26_press_releases_2026.md。
+- **SoFiUSDの供給**: DefiLlamaで**約$705M（2026-12-17）**、1か月前は約$324M。**2026-12-07にSolanaで3億SOFIDのミント**があり、供給は約$404Mから約$710Mへ+76%（onchainbeat、cropty）。発行チェーンはSolana、Ethereum、Polygon、Monad、Tempo（https://stablecoins.llama.fi/stablecoins ）。
+- SoFi自身のETF: THTA（Enhanced Yield、年率10.00%の分配）、SFYI（Social 50 Income）。

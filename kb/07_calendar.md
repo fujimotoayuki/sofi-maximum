@@ -25,3 +25,15 @@
 | 2030年末 | 商品数1億、$10億以上の事業を5つ、という目標 | | Q3'26 |
 
 カンファレンスの参加実績（2027年も同じ時期に出る可能性が高い）: Goldman Sachs Communacopia & Technology（9月）、J.P. Morgan Global Technology, Media and Communications（5月）。
+
+## 追記（2026-12-17、第3版）
+| 日付 | 予定 | 確度 | 出典 |
+|---|---|---|---|
+| 2027年1月上旬 | Q4'26の電話会議日程のPR | 例年どおりなら | IR RSS |
+| **2027-01-29（金）寄り前、8:00 ET（予想）** | Q4'26決算。コンセンサスEPS $0.19・売上$1.32B、会社のガイダンスは売上 約$1.375B・EPS $0.19 | **未確定**（Wall Street Horizon "UNCONFIRMED"） | 24を参照 |
+| 2027-01-14 | SoFi Active Investの最大$3,000の株プレゼントの締切 | 確定 | X @SoFi |
+| 2027-01-05 | HELOC／ホームエクイティの手数料免除の申込締切 | 確定 | sofi.com |
+| 2027-02-08〜14 | Super Bowl LXIの週（試合は2/14、SoFi Stadium） | 確定 | NFL |
+| 2027-03-11 | Citizens Bank訴訟の証拠開示の期限 | 裁判所の日程 | CourtListener |
+| 2027-04-15 | 同訴訟の略式判決などの申立て期限 | 同上 | 同上 |
+| 2027-12-31 | 新規会員のAPYブースト（+1.10%）のプロモ終了 | 確定 | sofi.com |

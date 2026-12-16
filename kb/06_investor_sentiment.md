@@ -48,3 +48,9 @@
 - @Investinc_Intel: BofAが売り評価を維持したことへの反発（10/28、いいね261）。
 - @Julian_Trades1: "Tech Platformは2027年に+25%成長のガイダンス"（11/1）。電話会議の記録で確認が必要。
 - 注意: $SOFIの検索結果には "株ブロガーを宣伝するボット" の投稿（@MarkLautrなどを持ち上げるもの）が大量に混ざる。信頼できる情報として扱わない。
+
+## 追記（2026-12-17、第3版）
+- **Muddy Watersの空売りレポート（2026-03）とForbesの特集（2026-06）**がKBから抜けていた。28_short_seller_controversy.md を参照。
+- 証券会社ごとの目標株価の全表、オプション、StockTwitsは24_analysts_options.md。BofAの目標は**$15.50で確定**（12/10、Neutralに格上げ）。**Morgan Stanleyも12/10にEqual-Weight（$15.50）へ格上げ**。Mizuhoは12/14に$20。
+- 13F・13G・ETFの保有者は22_sec_filings_holders.md。Reddit・YouTube・日本語ソースは25_community_japan.md。
+- 12/16の安値$11.88で52週安値を更新、終値$11.98（MarketBeat）。

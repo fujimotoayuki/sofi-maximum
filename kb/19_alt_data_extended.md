@@ -107,3 +107,10 @@
 
 ## 12. 取れなかったもの
 - Google Trends（APIが429）、Sensor TowerとAppfiguresの時系列、カード利用額のパネルデータ（有料）、NerdWalletとBankrateのSoFiの評価ページ（取得でエラー）、MSCIとSustainalyticsのESG評価（Morningstarのページの中身が読めない）、Redditの最新の購読者数（公式APIは403、GummySearchは終了）。
+
+## 追記（2026-12-17、第3版）
+- **アプリのダウンロード（推計）**: AltIndexで1日約3,333件（iOSとAndroidの平均）、**3か月で-60%**。月ごと: 6月8,222 → 8月8,445 → 9月8,333 → 10月6,398 → 11月3,333（https://altindex.com/ticker/sofi/app-downloads ）。新規会員の伸びの先行指標として要注意。
+- App Store 4.74（385,362件）、Google Play 3.8（54.6K件）（27を参照）。
+- SNSの言及とセンチメントの月次推移は24を参照。Instagram 249,818人。
+- SoFiUSDの供給 約$705M（DefiLlama、12/17）。
+- **Google Trends**: 今回もAPIは使えず（AltIndexも "not yet supported"）。**カード利用額のパネル**も無料のものはなし。

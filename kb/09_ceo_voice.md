@@ -42,5 +42,18 @@
 
 
 ## 追記（2026-12-16）
-- "Tough Questions"（bHyOnMaQN7I、2026-10-29）の文字起こしを取得した。要点（2027年のガイダンスを早めに出した理由、増資しないこと、資本の使い道の優先順位、成長の制約は「資本と認知度」、買収されずに独立を保つこと、空売りの見方）は **18_earnings_archive.md の8章**。全文の文字起こしは著作権のためこの資料一式には残していない。動画は https://www.youtube.com/watch?v=bHyOnMaQN7I 。
+- "Tough Questions"（bHyOnMaQN7I、2026-10-29）の文字起こしを取得した。要点（2027年のガイダンスを早めに出した理由、増資しないこと、資本の使い道の優先順位、成長の制約は「資本と認知度」、買収されずに独立を保つこと、空売りの見方）は **18_earnings_archive.md の8章**。全文は `_yt_tough_questions_transcript.txt`。
 - 注目の発言: 「追い出されるか死ぬまでここにいる」「株価が$100なら（増資も考える）。冗談だが」「EPSが$2〜4になれば、会社はとても大きな価値になる」。
+
+## 追記（2026-12-17、第3版）: 電話会議の公式書き起こしと新しいインタビュー
+- **公式の書き起こし（PDF）**: Q3'26 https://s27.q4cdn.com/749715820/files/content_files/SoFi-Third-Quarter-2026-Earnings-Transcript_FINAL-docx.pdf （36ページ）、Q2'26 https://s27.q4cdn.com/749715820/files/doc_financials/2026/q2/SoFi-2Q-2026-Earnings-Transcript_FINAL.pdf 。Q1'26はMotley Fool https://www.fool.com/earnings/call-transcripts/2026/04/29/sofi-sofi-q1-2026-earnings-call-transcript/ 。Goldman Communacopia（2026-09）は stockanalysis.com の書き起こし。
+- Q3'26電話会議の要点（Noto）:
+  - "we now serve 26.7 million products, and no single product defines us. In fact, 87% of our products are financial service products, not lending."
+  - **"great eight"**: 年換算売上$100M超の事業が8つ（$2B超が1つ、$1B超が1つ、$300M超が3つ、$100M超が3つ）。まだ入っていない新事業: SoFiUSD、Big Business Banking、SMB、SoFi Plus、Crypto。
+  - "Our original 2026 guidance assumed two rate cuts. Instead, we've already had one rate hike. Today we are positioned for two more rate hikes this year."
+  - "It's actually cheaper for us to use brokered deposits to fund our business than SoFi Money deposits."（仲介預金を増やした理由の説明）
+  - Q4ガイダンス: 調整後売上 約$1.375B（+36%）、EBITDA $492M、純利益$276M（利益率20%）、EPS $0.19。2027年は "organic capital generation without the need for raising additional capital"。
+- Bloomberg Tech（Q3決算日、aAvo0i7I39g）: "I feel as confident now of our business performing well in a rising rate environment as I feel it would perform in a declining rate environment." EBITDA利益率は "as high as 40% or more"。**2030年の目標: 売上$1B超の事業を5つ、$500M超を5つ、$100M超を5つ**。AIエージェントについて "AI agents find the best deals… SoFi is gonna win in that world"、"a brand like SoFi… has a better chance of building that trust"。
+- Bloomberg Tech（Q2決算日、mm-9uEp0Oxo）: 株価は当日-8.4%。"19th consecutive quarter of more than a rule of 40. It was actually a rule of 70"。利益見通しを上げなかった理由は "two rate increases" の想定と投資の継続。
+- Q2電話会議: **SoFi Plusは1四半期で有料会員20万人超（年換算$24M超）**、新規Plus会員の85%が既存会員。Q3では "100万人超に伸ばせる" と発言。
+- Q1電話会議: **キャッシュ売上を初めて開示**（28を参照）。

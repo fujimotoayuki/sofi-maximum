@@ -29,3 +29,14 @@
 
 ## 4. 未確認・調べ残し
 - CFPBの苦情データベース（APIが403で取得できず）。現在有効な同意命令（consent order）はないと見られるが要確認。10-Qの "Legal Proceedings" の全文の精読。データ侵害の全国での影響人数（ワシントン州以外）。
+
+## 追記（2026-12-17、第3版）: 2026年の訴訟・調査
+| 件名 | 内容 | 状況 | 出典 |
+|---|---|---|---|
+| **Citizens Bank, N.A. v. SoFi Bank, N.A.**（D. Conn. 3:26-cv-01459、2026-09-09提訴、Stefan R. Underhill判事） | 2024年以降に**住宅ローン担当30人を引き抜いた**、企業秘密の不正取得（Defend Trade Secrets Act）、"racketeering（組織的な不正）のパターン" と主張。コネチカットの9人が6月に辞職（うち6人は49分以内）。移った人たちの前年の実行額は$400M超、収入約$5M。SoFiは "baseless allegation" と反論 | 係争中。修正訴状の期限2026-11-09、証拠開示の期限2027-03-11、略式判決などの申立て期限2027-04-15。最後の提出は2026-12-14 | https://www.bankingdive.com/news/citizens-sues-sofi-allege-poaching-30-mortgage-employees-racketeering-charge/830302/ 、https://www.courtlistener.com/docket/74765202/citizens-bank-na-v-sofi-bank-na/ |
+| **Block & Levitonの証券詐欺の調査** | Q1決算後の株価急落（4/29に日中-13%超）とMuddy Watersのレポートを理由に、損失を出した投資家を募集。**正式な集団訴訟の提起は2026-12-17時点で未確認** | 2026-04-29告知、2026-12-04に再告知 | Benzinga 2026-04-29、Newsfile 2026-12-04 |
+| Muddy Watersの空売りレポート（3本） | 会計、償却率、LPB、未計上債務$312Mなど | SoFiは否定し、法的措置を検討と表明 | 28_short_seller_controversy.md |
+| Smith v. SoFi Securities（現金スイープ） | 既存の記載どおり（2026-06-05提訴）。ほかの法律事務所（Shamis & Gentile）も原告を募集（2026-07-07） | 初期段階 | https://openclassactions.com/lawsuits/sofi-cash-sweep-class-action-lawsuit.php |
+| Social Finance, LLC v. Carricarte IP Licensing（E.D. Pa. 2:25-cv-05508、特許US10949866B2） | SoFi側が提起した特許関連の訴訟 | 2025-09-24提訴、**2026-06-15終了**（棄却） | PatSnap |
+| Hayden v. StadCo LA（スタジアムでのコンサート中のけが） | SoFi Stadiumの運営会社が被告。SoFi本体は当事者ではない | 2026-12-07に棄却（再提起可能） | wisevoter 2026-12-10 |
+- SECの調査や修正再表示の発表は見つからなかった（2026-12-17）。

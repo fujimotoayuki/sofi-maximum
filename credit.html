@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>信用と証券化 — SOFI MAXIMUM</title>
+  <meta name="description" content="個人ローン償却率の長期推移と、2026年のSCLP証券化。定義の違う数字は分けて示す。">
+  <meta name="theme-color" content="#070b16">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=Noto+Sans+JP:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">本文へスキップ</a>
+  <header class="topbar">
+    <a class="brand" href="index.html">
+  <svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true">
+    <rect width="32" height="32" rx="8" fill="#07101f"></rect>
+    <rect x="1" y="1" width="30" height="30" rx="7" fill="none" stroke="#00A2C7" stroke-width="1.5"></rect>
+    <path d="M6.5 22.5 12 9.5l4 7 4-7 5.5 13" fill="none" stroke="#7ADFFF" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"></path>
+  </svg>
+  <span><strong>SOFI <span>MAXIMUM</span></strong><small>非公式ファンサイト</small></span>
+</a>
+    <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="rail">メニュー</button>
+  </header>
+  <div class="backdrop" id="backdrop" hidden></div>
+  <aside class="rail" id="rail">
+    <a class="brand" href="index.html">
+  <svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true">
+    <rect width="32" height="32" rx="8" fill="#07101f"></rect>
+    <rect x="1" y="1" width="30" height="30" rx="7" fill="none" stroke="#00A2C7" stroke-width="1.5"></rect>
+    <path d="M6.5 22.5 12 9.5l4 7 4-7 5.5 13" fill="none" stroke="#7ADFFF" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"></path>
+  </svg>
+  <span><strong>SOFI <span>MAXIMUM</span></strong><small>非公式ファンサイト</small></span>
+</a>
+<p class="asof-rail">資料時点 2026-12-17</p>
+<p class="nav-group">見る</p>
+<a class="navlink" href="index.html">ホーム</a>
+<a class="navlink" href="executive.html">経営サマリー</a>
+<a class="navlink" href="short.html">空売り論争</a>
+<a class="navlink" href="calendar.html">カレンダー</a>
+<p class="nav-group">数字</p>
+<a class="navlink" href="financials.html">財務</a>
+<a class="navlink" href="earnings.html">決算アーカイブ</a>
+<a class="navlink" href="credit.html" aria-current="page">信用と証券化</a>
+<a class="navlink" href="competitors.html">競合</a>
+<a class="navlink" href="altdata.html">アルトデータ</a>
+<p class="nav-group">事業</p>
+<a class="navlink" href="products.html">商品</a>
+<a class="navlink" href="press.html">2026年の発表</a>
+<a class="navlink" href="partners.html">提携</a>
+<a class="navlink" href="stadium.html">スタジアム</a>
+<a class="navlink" href="history.html">歴史</a>
+<p class="nav-group">人</p>
+<a class="navlink" href="consumer.html">消費者の声</a>
+<a class="navlink" href="community.html">コミュニティ</a>
+<a class="navlink" href="sentiment.html">投資家</a>
+<a class="navlink" href="analysts.html">アナリスト</a>
+<a class="navlink" href="holders.html">株主とSEC</a>
+<a class="navlink" href="ceo.html">CEOの声</a>
+<a class="navlink" href="careers.html">働く</a>
+<a class="navlink" href="legal.html">法務・規制</a>
+<a class="navlink" href="culture.html">文化・ESG</a>
+<p class="nav-group">資料</p>
+<a class="navlink" href="sources.html">出典と方法</a>
+  </aside>
+  <div class="mainwrap">
+    <main id="main">
+<div class="page">
+  <header>
+    <p class="kicker">Credit and ABS · 2026-12-17</p>
+    <h1>信用と証券化</h1>
+    <p class="lede">2024年より前の個人ローン償却率を、10-Q と 10-K から埋めた。2026年の ABS もここに置く。Q4'22 の四半期比率と、各案件の毎月の延滞は、まだ無い。空売り側の「実質 6.1%」との関係は <a href="short.html">空売り論争</a>。</p>
+  </header>
+
+  <section class="section">
+    <h2>個人ローンの年率償却率</h2>
+    <p>赤は 10-Q / 10-K の "annualized net charge-off"。水色は、このサイトの決算表が 2024Q3 以降に使っている見出しの率。定義が途中で揃うとは限らないので、線はつないでいない。2021Q4、2022Q4、2024Q2 は四半期の比率が見つかっていない。2020年通期は 2.29%、2021年通期は 0.99%、2022年通期は 1.86%（償却額 $88.5M、平均残高 $4.77B）。</p>
+    <div class="chart-card">
+      <div class="chart-box"><canvas id="chart-nco-history" aria-label="個人ローン償却率の長期推移"></canvas></div>
+    </div>
+    <div class="table-wrap wrap"><table class="data">
+      <thead><tr><th>期間</th><th>個人ローン</th><th>学生ローン</th><th>カード</th><th class="left">FVの想定デフォルト（個人 / 学生）</th></tr></thead>
+      <tbody>
+        <tr><td>2020年通期</td><td>2.29%</td><td>0.09%</td><td>—</td><td class="left">—</td></tr>
+        <tr><td>2021年通期</td><td>0.99%</td><td>0.32%</td><td>—</td><td class="left">—</td></tr>
+        <tr><td>Q1'21</td><td>1.69%</td><td>0.33%</td><td>—</td><td class="left">—</td></tr>
+        <tr><td>Q2'21</td><td>1.20%</td><td>0.22%</td><td>—</td><td class="left">—</td></tr>
+        <tr><td>Q3'21</td><td>0.60%</td><td>0.35%</td><td>—</td><td class="left">—</td></tr>
+        <tr><td>Q1'22</td><td>1.04%</td><td>0.27%</td><td>8.74%</td><td class="left">—</td></tr>
+        <tr><td>Q2'22</td><td>1.25%</td><td>0.28%</td><td>11.39%</td><td class="left">—</td></tr>
+        <tr><td>Q3'22</td><td>1.95%</td><td>0.33%</td><td>11.25%</td><td class="left">—</td></tr>
+        <tr><td>2022年通期</td><td>1.86%</td><td>0.31%</td><td>—</td><td class="left">—</td></tr>
+        <tr><td>Q1'23</td><td>2.97%</td><td>0.34%</td><td>—</td><td class="left">4.6% / 0.4%</td></tr>
+        <tr><td>Q2'23</td><td>2.94%</td><td>0.42%</td><td>—</td><td class="left">4.6% / 0.5%</td></tr>
+        <tr><td>Q3'23</td><td>3.44%</td><td>0.38%</td><td>—</td><td class="left">4.6% / 0.5%</td></tr>
+        <tr><td>Q4'23</td><td>3.98%</td><td>0.59%</td><td>—</td><td class="left">4.76% / 0.61%</td></tr>
+        <tr><td>Q1'24</td><td>3.5%</td><td>—</td><td>—</td><td class="left">4.8%（個人）</td></tr>
+        <tr><td>Q3'24〜Q3'26</td><td>3.52% → 2.26%</td><td>—</td><td>—</td><td class="left">見出しの系列。Q3'26 は 2.26%</td></tr>
+      </tbody>
+    </table></div>
+    <p>読み方は知識ベースのもの。2021年（給付の時期）の 0.6〜1.7% から、2023年末の約 4% まで上がり、その後は 3% 台で安定、と 23 は書く。2024年Q2以降の見出しの数字は決算アーカイブと四半期CSV。</p>
+    <div class="note">
+      <p><strong>電話会議の別の数字。</strong> Q1'26 は、延滞ローン売却を含めて 3.03%（前期比 +23bp、Motley Fool）。Q3'26 は、延滞ローン売却の影響を除いた推計で 3.4%（前年比 −80bp、前期比 −30bp）、90日延滞率 0.42%（公式書き起こし）。学生ローンは Q3 で 0.63%。Muddy Waters は「延滞ローンの売却で償却率を低く見せている。実質 6.1%」と主張する。SoFi は 2026年に、「含む」数字と「除く」推計の両方を出すようになった、と 23 は書く。Q4'22 は、通期 $88.5M から9か月 $42.4M を引くと償却額は約 $46.1M と計算できる。比率は未計算。</p>
+    </div>
+    <p class="src">出典は各 10-Q / 10-K。<a href="kb/23_securitization_credit.md">23</a> に URL がある。見出しの 2024Q3 以降は <code>data/quarterly_metrics.csv</code>。</p>
+  </section>
+
+  <section class="section">
+    <h2>公正価値のマーク</h2>
+    <p>帳簿が元本の何パーセントか。Q3 は高い割引率が主因で、影響は $800M 超のマイナス。ヘッジ益でほぼ相殺、と公式の書き起こし。</p>
+    <div class="table-wrap wrap"><table class="data">
+      <thead><tr><th>時点</th><th>個人</th><th>学生</th><th>住宅</th><th class="left">出典</th></tr></thead>
+      <tbody>
+        <tr><td>2025年（MWが引用）</td><td>106.4</td><td>—</td><td>—</td><td class="left">MW 2026-03-17</td></tr>
+        <tr><td>Q1'26</td><td>105.4%（−27bp）</td><td>105.2%（−40bp）</td><td>—</td><td class="left">Q1 書き起こし</td></tr>
+        <tr><td>Q2'26</td><td>104.7%（−71bp）</td><td>前期比 −85bp</td><td>—</td><td class="left">公式Q2。水準の "14.4%" は誤記と 23 は読む</td></tr>
+        <tr><td>Q3'26</td><td>103.3%（約 −140bp）</td><td>101.9%（約 −240bp）</td><td>101.5%（約 −330bp）</td><td class="left">公式Q3</td></tr>
+      </tbody>
+    </table></div>
+    <p>Q3 の 10-Q の個人ローン割引率は 5.56%（前期 4.97%）。詳細は <a href="short.html">空売り論争</a>。</p>
+  </section>
+
+  <section class="section">
+    <h2>2026年の個人ローン ABS（SCLP）</h2>
+    <div class="table-wrap wrap"><table class="data">
+      <thead><tr><th>案件</th><th class="left">時期と規模</th><th class="left">格付け・構造</th><th class="left">出典</th></tr></thead>
+      <tbody>
+        <tr><td>2026-1</td><td class="left">Fitch のプレセール 2026-01-13。裁量型の案件。</td><td class="left">Fitch。Morningstar DBRS は 19 が言及</td><td class="left"><a href="https://www.fitchratings.com/research/structured-finance/sofi-consumer-loan-program-2026-1-trust-us-abs-13-01-2026">Fitch</a></td></tr>
+        <tr><td>2026-2</td><td class="left">Fitch が格付け 2026-05-07。</td><td class="left">クラスA AAA(sf) から C の A(sf)。S&amp;P の比較表</td><td class="left"><a href="https://www.fitchratings.com/research/structured-finance/fitch-rates-sofi-consumer-loan-program-2026-2-trust-07-05-2026">Fitch</a></td></tr>
+        <tr><td>2026-3</td><td class="left">Fitch のプレセール 2026-06-17。</td><td class="left">A AAA / B AA / C A（S&amp;P 比較表）</td><td class="left"><a href="https://www.fitchratings.com/research/structured-finance/fitch-expects-to-rate-sofi-consumer-loan-program-2026-3-trust-presale-issued-17-06-2026">Fitch</a></td></tr>
+        <tr><td>2026-C</td><td class="left">S&amp;P プレセール 2026-08-10。クロージング 2026-08-19。当初プール約 $500M（カットオフ 2026-07-19）。</td><td class="left">クラス A〜E（68.6% / 7.9% / 7.3% / 8.0% / 4.3%）。劣後は A 27.60%、B 19.65%、C 12.35%、D 4.30%。当初 OC 3.80% から目標 8.05%。準備金 0.48%。S&amp;P の想定累積デフォルト 8.9%。格付けは A AAA(sf) / B AA(sf) / C A(sf) / E BB(sf)。D は抜粋で未確認。プールには、SoFi から forward flow で買った参加売り手が持っていたローンを含む。</td><td class="left"><a href="https://www.spglobal.com/ratings/en/regulatory/article/-/view/type/HTML/id/3608727">S&amp;P</a></td></tr>
+        <tr><td>2026-4</td><td class="left">2026-09-23 クロージング予定。$460M。主幹事 J.P. Morgan。借り手の所得が以前より高い、と報道。</td><td class="left">S&amp;P と Fitch</td><td class="left"><a href="https://asreport.americanbanker.com/news/sofis-latest-consumer-loan-abs-raising-460-million-has-higher-earners">ASR 2026-09-16</a></td></tr>
+      </tbody>
+    </table></div>
+    <p>2026-C は、LPB で売ったローンを、買い手側がもう一度証券化する構造、と 23 は読む。Muddy Waters が「LPB は偽装された借入で、SoFi が 5% のリスクを負う」と主張したのはこの種の構造。SoFi Bank はスポンサー兼サービサー。2019〜2021年のクラスAの劣後は 18〜22.5%。2026-C は 27.60% と厚い（OC が薄いぶん劣後で補う設計）、と S&amp;P 表の比較。毎月の延滞・損失（10-D）は未取得。</p>
+  </section>
+</div>
+
+    </main>
+    <footer class="footer">
+      <div class="inner">
+        <p><strong>免責。</strong> これは非公式のファンサイトです。SoFi Technologies, Inc. およびその関係会社とは無関係で、提携・承認・後援のいずれもありません。投資助言ではありません。掲載の数字は2026年12月16日および17日時点の調査資料に基づき、その後変わっている可能性があります。</p>
+        <p>SOFI MAXIMUM はファンが作った資料サイトです。SoFiのロゴは使っていません。写真のクレジットは<a href="sources.html#credits">出典ページ</a>にあります。</p>
+      </div>
+    </footer>
+  </div>
+  <script src="js/data.js"></script>
+  <script src="js/vendor/chart.umd.min.js"></script>
+  <script src="js/pages/credit.js"></script>
+  <script src="js/site.js"></script>
+</body>
+</html>

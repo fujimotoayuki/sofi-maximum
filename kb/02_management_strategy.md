@@ -89,3 +89,8 @@ Tom Hutton（会長、71）、Steven Freiberg（副会長、69）、Anthony Noto
 
 ## 6. 投資家向け説明会（Investor Day）
 - 直近のInvestor Dayの開催は確認できず（未確認）。Q3'26で示した2030年目標が、事実上の中期目標になっている。
+
+## 追記（2026-12-17、第3版）
+- **Columnの買収の打診**: Forbes（2026-06-16）によると、Notoは2025年にColumn（Plaid共同創業者William Hockeyの銀行インフラ企業）に**$6Bでの買収を非公式に提案**（株式で支払う想定）。協議は2026年初めに終了。Tech Platformを融資から分散させる狙い（28を参照）。
+- 2030年の目標の補足（Bloomberg Tech、2026-10-27）: 売上$1B超の事業を5つ、$500M超を5つ、$100M超を5つ。EBITDA利益率は将来40%以上も可能。
+- 役員報酬の表とCEO報酬比248倍は22_sec_filings_holders.md。

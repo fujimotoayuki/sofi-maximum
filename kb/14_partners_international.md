@@ -31,3 +31,10 @@
 
 ## 5. 調べ残し
 - LPBの契約ごとの残高と使用率。Mastercardとの契約の正式な内容。海外売上の比率（10-Kの地域別開示）。
+
+## 追記（2026-12-17、第3版）
+- **Payward（Kraken）**: 2026-09-03に正式なPR "SoFi and Payward Partner to Connect Banking and Digital Asset Markets"（IR RSS、The Block "link banking network with Kraken infrastructure"）。
+- **Orbi（メキシコ）**: SoFi Tech SolutionsがOrbi、Mastercardと暗号資産連動カードを開始（2026-10-08）。法定通貨か暗号資産の残高で支払い、購入時に換算。
+- **Prudential**: 定期生命保険SimplyTermをアプリで提供（2026-10-21）。体験はSoFiが構築・運営。
+- **FICO**: SoFi BankがFICO Preferred Programに参加（2026-12-01）。
+- **Galileo（SoFi Tech Solutions）**: SoFi本体のFedNowの送金・受取を実現（2026-04-13）。新規の外部顧客の大型発表は、2026年はOrbiのほかに見つからなかった。

@@ -50,3 +50,9 @@
 - **Forbes Advisor**: SoFiの個別の評価ページは取得がタイムアウト。高金利の普通預金の比較記事（2026年版、「最大4.25% APY」）があることは確認した。
 - **アプリ**: App Store 4.7（38.5万件）、Financeランキング19位。Google Play 3.8（5.46万件）、ダウンロード500万以上（2026-12-16）。
 - **Reddit**: r/sofi 7.9万人。話題は「痛みと怒り」が最多（口座、直接入金、送金）。
+
+## 追記（2026-12-17、第3版）: 評価の最新値
+- App Store **4.74（385,362件）**、Google Play **3.8（54.6K件、前回3.7から上昇）**、Trustpilot **4.4（15,685件、5つ星80%・1つ星11%、否定的レビューの67%に返信）**。Forbes Advisor「Best Online Banks of 2026」で**4.9、Best For Full-Service Online Banking**。NerdWalletの個人ローン4.6。詳細と出典は27_product_rates_live.md のD。
+- Trustpilotの要約（AI生成、5,368件ベース）: 申し込みが簡単、入金が速い、金利が低いという声が多い。一方で "どの借金を返したのか分かりにくい" という声も。
+- **The Banker（FT系）の2026年 Bank of the Year（米国）**: 一次ソース（The Banker Americas 2026）がX投稿で確認できた（@DataDInvesting 2026-12-03）。
+- 2026-10-05にSoFiが "SoFiを装う詐欺" への注意を公表（Newsroom）。
