@@ -9,6 +9,7 @@ SoFi Technologies（$SOFI）の非公式ファンサイトです。公式サイ�
 | ファイル | 内容 |
 |---|---|
 | `index.html` | ホーム。見出しのKPI |
+| `outlook.html` | 知識ベースからの今後の見立て。強気・基準・弱気 |
 | `executive.html` | 経営者向けサマリー |
 | `short.html` | 空売り論争。主張、反論、その後の開示 |
 | `financials.html` | 売上、会員、商品、EPS、預金などのチャート |
