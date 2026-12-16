@@ -35,4 +35,4 @@
 ## 追記（2026-12-16）
 - **ESG評価**: MSCI、Sustainalytics、S&PのESGスコアは、今回も公開ページから読めなかった（Morningstarのサステナビリティのページは中身が読めない）。サステナビリティ報告書は2025年版（Corporate Responsibility Report）の存在を確認したが、本文は取得できなかった。2026年版は未確認。
 - **日本のメディア**: 日経会社情報DIGITALに銘柄ページがあり、株探は決算のたびに報じている（呼び方は「ソーファイ」）。詳しくは19の11章。
-- **CEOのインタビュー "Tough Questions"** の文字起こしを取得した（18の8章、`_yt_tough_questions_transcript.txt`）。
+- **CEOのインタビュー "Tough Questions"** の要点は 18 の8章。文字起こし全文は著作権のため載せていない。動画は https://www.youtube.com/watch?v=bHyOnMaQN7I 。

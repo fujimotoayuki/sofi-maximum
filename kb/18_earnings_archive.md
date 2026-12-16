@@ -177,7 +177,7 @@
 10. **株主還元**: 自社株買いについてNotoは「今は事業への投資が優先」と話している。
 
 ## 8. 決算後のインタビューでのNotoの発言（"Tough Questions"、2026-10-29公開、再生約5.9万回）
-出典: YouTube「EXCLUSIVE: I Asked SoFi CEO Anthony Noto Your TOUGH Questions…」 https://www.youtube.com/watch?v=bHyOnMaQN7I （TubeAlfredで文字起こしを2026-12-16に取得。全文は `_yt_tough_questions_transcript.txt`、64分50秒）。**前回の調べ残しを解消**。
+出典: YouTube「EXCLUSIVE: I Asked SoFi CEO Anthony Noto Your TOUGH Questions…」 https://www.youtube.com/watch?v=bHyOnMaQN7I （64分50秒。文字起こし全文は著作権のためこの資料一式には残していない）。**前回の調べ残しを解消**。
 - **2027年のガイダンスを早めに出した理由**: 「事業の実力と市場の見方の差が、日に日に広がっていた」。純金利収益が積み上がり「来年の見通しがこれほど立つのは初めて」。
 - **金利**: 「高金利でも低金利と同じくらい自信がある」。約$50Bの融資の評価損（約$800M）はヘッジの利益で相殺した。利上げは新しい融資の金利に早めに転嫁する。利下げなら住宅ローンと借り換えの需要が戻る、と説明。
 - **2027年の部門別の想定**: Lending +25%、Tech Platform +25%、Financial Services +35%（CFOが電話会議で話した数字を、Notoが記憶から引用）。

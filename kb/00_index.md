@@ -27,7 +27,7 @@
 | _quarterly_metrics.csv | 四半期の全指標（26列、2021Q1〜2026Q3） |
 | _xbrl_quarterly_raw.csv | SEC XBRLから作った四半期の生データ |
 | _fdic_sofi_bank.csv | SoFi Bank N.A.のFDICのデータ（2021年〜、24四半期） |
-| _yt_tough_questions_transcript.txt | Notoのインタビュー（2026-10-29、64分）の文字起こしの全文 |
+| （掲載せず） | Notoのインタビュー（2026-10-29、64分）の文字起こし全文は著作権のため載せていない。動画は https://www.youtube.com/watch?v=bHyOnMaQN7I |
 | _form4_2026.json | 2026年のインサイダー取引（Form 4）の生データ |
 
 ## 1ページのCEOブリーフィング（2026年12月16日時点）

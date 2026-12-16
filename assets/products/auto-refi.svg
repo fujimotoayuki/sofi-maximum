@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Auto Loan Refinance illustration">
+  <rect width="640" height="400" fill="#101a30"/>
+  <rect x="18" y="18" width="604" height="364" rx="22" fill="none" stroke="#7adfff" stroke-opacity="0.45"/>
+  <text x="40" y="58" fill="#8ea0b8" font-family="Inter, sans-serif" font-size="13" letter-spacing="1.5">FAN-SITE ILLUSTRATION</text>
+  <rect x="430" y="70" width="150" height="250" rx="22" fill="#070b16" stroke="#7adfff" stroke-width="3"/>
+        <rect x="448" y="108" width="114" height="150" rx="8" fill="#13233f"/>
+        <circle cx="505" cy="286" r="8" fill="#7adfff"/>
+  <text x="40" y="250" fill="#f3f7fb" font-family="Inter, sans-serif" font-size="30" font-weight="700">Auto Loan Refinance</text>
+  <text x="40" y="300" fill="#7adfff" font-family="Inter, sans-serif" font-size="24" font-weight="700">Rate page not opened</text>
+  <text x="40" y="344" fill="#b7c6da" font-family="Inter, sans-serif" font-size="14">Not a SoFi product photo or logo</text>
+</svg>

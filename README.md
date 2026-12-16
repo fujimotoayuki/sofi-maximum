@@ -12,7 +12,7 @@ SoFi Technologies（$SOFI）の非公式ファンサイトです。公式サイ�
 | `executive.html` | 経営者向けサマリー |
 | `financials.html` | 売上、会員、商品、EPS、預金などのチャート |
 | `earnings.html` | 2021年からの決算と、決算日の株価 |
-| `products.html` | 商品、金利、手数料 |
+| `products.html` | 商品名ごとのカタログ。金利、手数料、図版 |
 | `competitors.html` | 17銘柄のバリュエーション |
 | `consumer.html` | 評価と苦情 |
 | `sentiment.html` | アナリスト、空売り、Form 4 |
