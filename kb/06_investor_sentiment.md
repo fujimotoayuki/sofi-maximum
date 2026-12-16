@@ -53,4 +53,5 @@
 - **Muddy Watersの空売りレポート（2026-03）とForbesの特集（2026-06）**がKBから抜けていた。28_short_seller_controversy.md を参照。
 - 証券会社ごとの目標株価の全表、オプション、StockTwitsは24_analysts_options.md。BofAの目標は**$15.50で確定**（12/10、Neutralに格上げ）。**Morgan Stanleyも12/10にEqual-Weight（$15.50）へ格上げ**。Mizuhoは12/14に$20。
 - 13F・13G・ETFの保有者は22_sec_filings_holders.md。Reddit・YouTube・日本語ソースは25_community_japan.md。
-- 12/16の安値$11.88で52週安値を更新、終値$11.98（MarketBeat）。
+- 12/16の安値$11.88で52週安値を更新、終値$11.98（前日比-0.50%、出来高 約5,220万株、Yahoo）。同日NASDAQは+1.48%で逆行安（MarketBeat、Yahoo）。
+- @CoffeeShop1111（12/16）: SoFi・Upstart・Happen（旧LendingClub）のQ3'26比較。SoFiの組成額$16.93BはUpstartの4倍超（https://x.com/CoffeeShop1111/status/2133275653273538944 ）。
