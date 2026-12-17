@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>信用と証券化 — SOFI MAXIMUM</title>
-  <meta name="description" content="個人ローン償却率の長期推移と、2026年のSCLP証券化。定義の違う数字は分けて示す。">
+  <meta name="description" content="貸した金は返ってきているか、貸す金はどこから来てリスクは誰が持つか。延滞率、償却率、FVマーク、証券化とLPB、調達構成を決算ごとに監視する。">
   <meta name="theme-color" content="#0e0e10">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -74,448 +74,296 @@
 <div class="page">
   <p class="kicker">Credit</p>
   <h1>信用と証券化</h1>
-  <div class="doc">
-<p>対象: credit.html（現行、2026-12-17時点。償却率表・FVマーク表・2026年ABS表の3表）
-作成: 2026-12-17。現行ページ、short.html、KB 01・02・09・13・14、financials-expansion-plan.md を読み、不足分は公式出典で補った。確認日は特記なき場合2026-12-17。
-方針: 黒基調ダーク、サンセリフ。ヒーローは画像1枚のみ（見出し文・説明文なし）。図表が主役、文章は短く。スクロール連動のチャート描画・カウントアップ前提。</p>
-<hr />
-<h2>0. 現行ページの診断</h2>
-<p>現行は表3つが置いてあるだけで、「このページを見ると何が分かるか」が無い。償却率の定義が複数ある理由、証券化とLPBのつながり、空売り論争との境界も書かれていない。</p>
-<hr />
-<h2>1. このページの役割（冒頭に置く）</h2>
-<blockquote>
-<p><strong>「貸した金は返ってきているか」と「貸す金はどこから来て、リスクは誰が持つか」を監視するページ。</strong>
-決算のたびに4つを見る。①延滞率（遅れ始めた割合）②償却率（返らなかった割合）③公正価値マーク（保有ローンの帳簿評価）④証券化・LPBの条件（市場がSoFiのローンをいくらで引き受けるか）。
-4つそろって悪化したら信用の事故。1つだけ動いたら、まず定義と金利の影響を疑う。</p>
-</blockquote>
-<table>
-<thead>
-<tr>
-<th>見るもの</th>
-<th>分かること</th>
-<th>判断</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>90日延滞率</td>
-<td>事故の予告。償却より数か月先に動く</td>
-<td>上がり続けたら数四半期後の償却上昇を前提に置く</td>
-</tr>
-<tr>
-<td>償却率（定義3種）</td>
-<td>実際に失った割合</td>
-<td>定義をそろえて比べる。定義の差そのものが論点</td>
-</tr>
-<tr>
-<td>FVマーク・割引率・想定デフォルト</td>
-<td>帳簿の前提が現実と合っているか</td>
-<td>前提が緩む方向にだけ動いていないか</td>
-</tr>
-<tr>
-<td>ABSの劣後・スプレッド、LPB需要</td>
-<td>外部市場がSoFiの審査をどう値付けするか</td>
-<td>条件悪化は、内部数字より先に市場が疑うサイン</td>
-</tr>
-<tr>
-<td>調達構成（預金／ブローカー預金／warehouse）</td>
-<td>成長を誰の金で賄うか</td>
-<td>ブローカー預金・warehouseの膨張は預金成長が融資に追いつかないサイン</td>
-</tr>
-</tbody>
-</table>
-<h3>空売り論争ページとの分担（重複させない）</h3>
-<table>
-<thead>
-<tr>
-<th></th>
-<th>信用と証券化（本ページ）</th>
-<th>空売り論争（short.html）</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>仕事</td>
-<td>数字と仕組みの置き場。定義・系列・構造図</td>
-<td>主張と反論の置き場。何が未決着か</td>
-</tr>
-<tr>
-<td>償却率</td>
-<td>定義3種の系列と差が出る仕組み</td>
-<td>「実質6.1%」の主張と反論</td>
-</tr>
-<tr>
-<td>LPB・証券化</td>
-<td>資金とリスクの流れ、案件条件</td>
-<td>「偽装された借入」の主張と反論</td>
-</tr>
-<tr>
-<td>更新</td>
-<td>決算・ABS発行のたび</td>
-<td>新しい主張・訴訟・開示のたび</td>
-</tr>
-</tbody>
-</table>
-<p>本ページは主張の真偽を裁かない。論争ページの数字は本ページへリンクする。</p>
-<hr />
-<h2>2. 構成（HTML化前提）</h2>
-<table>
-<thead>
-<tr>
-<th>節</th>
-<th>主役の図表</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>ヒーロー</td>
-<td>写真1枚（§7）</td>
-</tr>
-<tr>
-<td>§1 役割</td>
-<td>判断の対応表</td>
-</tr>
-<tr>
-<td>§3 仕組み</td>
-<td>3経路の流れ図SVG</td>
-</tr>
-<tr>
-<td>§4 信用指標</td>
-<td>償却率の折れ線（定義別）＋指標表</td>
-</tr>
-<tr>
-<td>§5 証券化</td>
-<td>案件表＋劣後構造の積み上げ棒SVG</td>
-</tr>
-<tr>
-<td>§6 調達構成</td>
-<td>積み上げ棒SVG（2時点）</td>
-</tr>
-<tr>
-<td>§7 画像計画／§8 出典・未確認</td>
-<td>—</td>
-</tr>
-</tbody>
-</table>
-<hr />
-<h2>3. 仕組み — 貸す金とリスクの3経路</h2>
-<table>
-<thead>
-<tr>
-<th>経路</th>
-<th>金の出どころ</th>
-<th>リスクを持つ人</th>
-<th>SoFiの収入</th>
-<th>見る指標</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>A. 自社保有</td>
-<td>預金（2026Q3 $51.3B）</td>
-<td>SoFi（銀行）</td>
-<td>金利収入（NIM 6.14%、2026Q3）</td>
-<td>延滞・償却・FV・自己資本</td>
-</tr>
-<tr>
-<td>B. 証券化（ABS）</td>
-<td>債券投資家</td>
-<td>投資家（劣後から先に損失）</td>
-<td>売却益・サービシング料</td>
-<td>劣後、スプレッド、格付け</td>
-</tr>
-<tr>
-<td>C. LPB</td>
-<td>プライベートクレジット等のパートナー</td>
-<td>パートナー（契約条件による）</td>
-<td>組成・紹介手数料＋サービシング料</td>
-<td>組成額、手数料、買い手需要</td>
-</tr>
-</tbody>
-</table>
-<p>組成と行き先（2026Q3）: 組成総額$16.9B（前年比+71%）。個人$12.6B（うちLPB $3.6B）、学生$2.9B、住宅$1.4B（うちホームエクイティ約40%）。保有残高は個人$32.1B・学生$18.5B・住宅$1.8B、合計$52.5B（FV、2026-09-30）。出典: KB 01（Q3'26決算リリース、SEC 2026-10-27 https://www.sec.gov/Archives/edgar/data/1818874/000181887426000065/a2026q3earningsrelease.htm ）。</p>
-<h3>経路C（LPB）の流れ</h3>
-<ol>
-<li>借り手はSoFiのアプリから申し込む。審査はSoFi基準＋パートナーの適格条件（credit box）の両方。</li>
-<li>SoFiが組成し数日でパートナーへ売却（forward flow）。紹介のみで組成しない形もある。</li>
-<li>サービシング（回収・延滞対応）はSoFiに残り、手数料を受け取る。</li>
-<li>パートナーが買ったローンを自ら証券化することもある（2026-C型、§5）。SoFi Bankがスポンサー兼サービサーの案件もある。</li>
-</ol>
-<p>規模と枠: LPB組成は2024年$2.1B（SoFi発表2025-03-13）→2026Q3単四半期$3.8B、売上寄与$153.4M（KB 01）。枠はFortress $2B（2024-10-14）、Blue Owl最大$5B・2年（2025-03-13）、Fortress＋Edge Focus $3.2B（2025-04-17）、2026Q1新規3社$3.6B（KB 14）。中小企業ローン・ホームエクイティへの拡大とBasepoint Capitalとの3年・$3B契約はQ2'26電話会議由来の既存原稿記載で、一次出典は[未確認]。経営陣は需要が供給を上回ると説明（GS Communacopia、KB 14）。</p>
-<p>[解釈] LPBは審査と集客を売る形。資本を使わない代わり、収入は買い手の意欲に左右される。プライベートクレジットが引き締まれば需要が減る（KB 14）。経路AとCの配分は四半期ごとにrisk-adjusted returnで判断するとCFOが説明（KB 09）。</p>
-<h3>経路B（証券化）とwarehouse</h3>
-<p>ローンの束を器に入れ、優先順位の違う債券（クラスA〜E等）に切って売る。損失は劣後から被る。劣後が厚い＝投資家が要求する安全余裕が大きい。ただしOC（超過担保）との組み合わせで設計が変わるため、劣後単独で比べない（2026-C、§5）。</p>
-<p>warehouse借入は組成から保有・証券化までのつなぎ。2025年末は個人・学生とも$0、2026Q3は個人$1.09B（枠$3.7B）・学生$0.96B（枠$3.48B）（KB 01）。預金より高い調達で、膨張は預金成長が融資に追いつかないサイン。預金はwarehouseより145bp安い（2026Q3、会社試算、KB 01）。</p>
-<p>延滞ローン売却は4つ目の出口。返済が止まったローンを償却前に売るため、見出しの償却率に損が出ない。定義が3つある理由はこれ（§4）。</p>
-<hr />
-<h2>4. 信用指標 — 定義をそろえて読む</h2>
-<h3>償却率は3つある</h3>
-<table>
-<thead>
-<tr>
-<th>定義</th>
-<th>中身</th>
-<th>直近値（時点つき）</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>見出しの年率償却率</td>
-<td>決算リリース見出し系列。延滞ローン売却分を含まない</td>
-<td>個人2.26%・学生0.63%（2026Q3）</td>
-</tr>
-<tr>
-<td>all-in推計</td>
-<td>延滞売却がなかったと仮定した会社の推計</td>
-<td>個人約3.4%（2026Q3、前年比-80bp・前期比-30bp）。2025Q3 4.2%→2026Q2 3.7%→2026Q3 3.4%</td>
-</tr>
-<tr>
-<td>10-Q/10-Kの年率純償却率</td>
-<td>会計開示系列。2024年以前はこちら</td>
-<td>個人2020年2.29%→2021年0.99%→2022年1.86%→2023Q4 3.98%</td>
-</tr>
-</tbody>
-</table>
-<p>出典: KB 01 §3、現行credit.html。図では3系列を分け、定義名を線の端に直接書く。2021年の0.6〜1.7%は給付・猶予の時期の低さで実力ではない。ピークは2023年末の約4%で、all-inでも3%台前半へ低下中（2026Q3時点）。カードは2022年に8.74〜11.39%（現行ページ表）と高いが残高は小さい。</p>
-<h3>指標表（2026Q3）</h3>
-<table>
-<thead>
-<tr>
-<th>指標</th>
-<th>値</th>
-<th>見方</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>90日延滞率（個人）</td>
-<td>0.42%（学生0.13%は既存原稿記載、一次出典[未確認]）</td>
-<td>償却の先行指標。系列は無く[未確認]、決算ごとに1点足す</td>
-</tr>
-<tr>
-<td>借り手の質</td>
-<td>個人FICO 743・所得$150K、学生FICO 761・所得$154K（既存原稿記載、Q3'26リリース由来とされる）</td>
-<td>「信用の低い層へ下りない」の数字。申込の約70%を断る（JPM 2026-05、KB 09）</td>
-</tr>
-<tr>
-<td>リスク調整後マージン（個人）</td>
-<td>約7.6%（クーポン12.8%＋組成手数料1.4%－調達3.1%－損失3.4%）</td>
-<td>損失が想定内なら保有するほど儲かる構造</td>
-</tr>
-<tr>
-<td>累積損失</td>
-<td>許容上限7〜8%（会社前提）。2022Q4〜2025Q4ビンテージは残高33%残存時点で4.71%、2017年は同時点6.62%</td>
-<td>年率よりビンテージ曲線が「審査が緩んだか」に答える</td>
-</tr>
-<tr>
-<td>FV前提（個人、2026-09-30）</td>
-<td>クーポン12.78%、デフォルト想定5.10%（前期4.77%）、割引率5.56%（前期4.97%）、2年SOFR 4.75%</td>
-<td>デフォルト想定の上昇が続くかを見る</td>
-</tr>
-</tbody>
-</table>
-<p>出典: KB 01 §3。延滞が上がって償却が下がる形は、売却で償却を先送りする疑いの形として明記する（裁定は論争ページ）。</p>
-<h3>FVマーク</h3>
-<table>
-<thead>
-<tr>
-<th>時点</th>
-<th>個人</th>
-<th>学生</th>
-<th>住宅</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>2025年（空売りレポート引用値）</td>
-<td>106.4</td>
-<td>—</td>
-<td>—</td>
-</tr>
-<tr>
-<td>2026Q1</td>
-<td>105.4%</td>
-<td>105.2%</td>
-<td>—</td>
-</tr>
-<tr>
-<td>2026Q2</td>
-<td>104.7%</td>
-<td>前期比-85bp</td>
-<td>—</td>
-</tr>
-<tr>
-<td>2026Q3</td>
-<td>103.3%</td>
-<td>101.9%</td>
-<td>101.5%</td>
-</tr>
-</tbody>
-</table>
-<p>出典: 現行credit.html（各四半期書き起こし）。2026Q3は金利上昇で累積含み益$2.03B（6月末）→$1.40B（9月末）。FV損失$800M超をヘッジ益約$734Mがほぼ相殺（KB 01）。</p>
-<p>[解釈] マーク低下は今のところ金利で説明がつく範囲。監視点はデフォルト想定5.10%への上昇。想定が上がり続ければ、低下理由が金利から信用へ移ったサイン。</p>
-<hr />
-<h2>5. 証券化（ABS）— 市場が付ける値段</h2>
-<p>2026年の個人ローンABS（SCLP）。</p>
-<table>
-<thead>
-<tr>
-<th>案件</th>
-<th>時期・規模</th>
-<th>構造</th>
-<th>読み方</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>2026-1</td>
-<td>Fitchプレセール2026-01-13</td>
-<td>裁量型</td>
-<td>詳細[未確認]</td>
-</tr>
-<tr>
-<td>2026-2</td>
-<td>Fitch格付け2026-05-07</td>
-<td>A AAA(sf)〜C A(sf)</td>
-<td>最上位AAA維持</td>
-</tr>
-<tr>
-<td>2026-3</td>
-<td>Fitchプレセール2026-06-17</td>
-<td>A AAA／B AA／C A</td>
-<td>同上</td>
-</tr>
-<tr>
-<td>2026-C</td>
-<td>S&amp;Pプレセール2026-08-10、クロージング2026-08-19、プール約$500M</td>
-<td>A〜E（68.6／7.9／7.3／8.0／4.3%）。劣後A 27.60%・B 19.65%・C 12.35%・D 4.30%。OC当初3.80%→目標8.05%、準備金0.48%。S&amp;P想定累積デフォルト8.9%。格付けA AAA／B AA／C A／E BB(sf)、Dは[未確認]</td>
-<td>LPBで売ったローンを買い手が再証券化する形。劣後は2019〜2021年（A 18〜22.5%）より厚いがOCが薄い分の補い。S&amp;P想定8.9%は会社の累積想定7〜8%より保守的</td>
-</tr>
-<tr>
-<td>2026-4</td>
-<td>2026-09-23クロージング予定、$460M、主幹事J.P. Morgan</td>
-<td>S&amp;P・Fitch。加重平均スプレッド83bp（KB 02、LPB担保で8件目）</td>
-<td>スプレッドは市場の値付け。次回で広がるかが監視点</td>
-</tr>
-</tbody>
-</table>
-<p>出典: 現行credit.html（Fitch・S&amp;P・ASR 2026-09-16）、KB 02 §4.3。毎月の延滞・損失（10-D）は未取得[未確認]。</p>
-<p>図: 2026-Cのクラス構成を積み上げ棒SVGにし、損失が下（劣後）から被る向きを矢印で示す。</p>
-<hr />
-<h2>6. 調達構成 — 成長を誰の金で賄うか</h2>
-<table>
-<thead>
-<tr>
-<th>項目</th>
-<th>2025-12-31</th>
-<th>2026-09-30</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>預金合計</td>
-<td>$37.51B</td>
-<td>$51.33B</td>
-</tr>
-<tr>
-<td>うち定期預金</td>
-<td>$1.24B</td>
-<td>$7.65B</td>
-</tr>
-<tr>
-<td>うちブローカー経由預金</td>
-<td>$1.40B</td>
-<td>$7.81B</td>
-</tr>
-<tr>
-<td>warehouse（個人／学生）</td>
-<td>$0／$0</td>
-<td>$1.09B／$0.96B</td>
-</tr>
-<tr>
-<td>総自己資本比率</td>
-<td>22.9%</td>
-<td>17.0%</td>
-</tr>
-<tr>
-<td>銀行CET1</td>
-<td>17.60%（前年）</td>
-<td>14.86%</td>
-</tr>
-</tbody>
-</table>
-<p>出典: KB 01 §5、KB 13（CET1、2026Q3コールレポート）。規制最低は10.5%（Q3'26電話会議）。経営陣は2027年計画に増資不要とし、13.5%の比率で約$29Bのリスク資産を追加で持てると試算（KB 01）。</p>
-<p>[解釈] 預金は増えたが増分の質が変わった。ブローカー・定期は金利で買う預金で粘着性が違う。CEOはブローカー預金のほうがSoFi Money預金より安いと説明（Q3'26電話会議、KB 09）。安さと粘着性の選択であり、構成比がどこで止まるかを見る。2028-01-01施行の新資本規則で消費者ローンのリスクウェイトは100%→90%（KB 01・13）。施行までの自己資本比率の底が監視点。</p>
-<h3>監視リスト（ページ末尾に置く）</h3>
-<table>
-<thead>
-<tr>
-<th>見るもの</th>
-<th>悪化のサイン</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>all-in償却率（個人）</td>
-<td>3%台後半への上昇</td>
-</tr>
-<tr>
-<td>90日延滞率</td>
-<td>0.42%から明確に上がる</td>
-</tr>
-<tr>
-<td>FVマーク（個人）</td>
-<td>100%割れ</td>
-</tr>
-<tr>
-<td>デフォルト想定</td>
-<td>5.10%からさらに上がる</td>
-</tr>
-<tr>
-<td>ブローカー預金比率</td>
-<td>預金の2割超</td>
-</tr>
-<tr>
-<td>warehouse使用率</td>
-<td>枠に対する比率の上昇</td>
-</tr>
-<tr>
-<td>LPB組成比率</td>
-<td>買い手需要減退で自社保有に滞留</td>
-</tr>
-<tr>
-<td>ABS劣後・想定デフォルト</td>
-<td>新規案件でさらに厚く・高くなる</td>
-</tr>
-</tbody>
-</table>
-<hr />
-<h2>7. 画像・図の計画</h2>
-<ul>
-<li>ヒーロー写真1枚: 銀行・金庫・債券市場を思わせるCC実写（Wikimedia Commons、クレジット表記）。公式ロゴ・公式OGPは使わない。</li>
-<li>図1（自作SVG）: 3経路の流れ図。借り手→SoFi→保有／ABS投資家／LPBパートナー。リスク所在を色分け、スクロールで経路ごとに点灯。</li>
-<li>図2（自作SVG）: 償却率3系列の折れ線。2021年の低さに「給付・猶予の時期」注記。</li>
-<li>図3（自作SVG）: 2026-C劣後構造の積み上げ棒。</li>
-<li>図4（自作SVG）: 調達構成の積み上げ棒（2時点。系列化できたら四半期へ拡張）。</li>
-</ul>
-<hr />
-<h2>8. 出典と未確認</h2>
-<p>主な出典:
-- KB 01 §3・§5（SEC決算リリース・10-Q由来）、KB 02・09・13・14
-- 現行credit.html（償却率長期表・FVマーク・2026年ABS表。Fitch・S&amp;P・ASR出典）
-- SoFi発表2025-03-13（Blue Owl $5B、LPB定義、2024年組成$2.1B）https://www.sofi.com/newsroom/sofi-expands-loan-platform-business-5-billion-agreement-blue-owl-capital-funds/
-- LPBの流れ詳細はCovenant Lite #38（2025-09-29、二次出典）https://covenantlite.substack.com/p/covenant-lite-38-fortress-and-blue
-- Q3'26決算リリース https://www.sec.gov/Archives/edgar/data/1818874/000181887426000065/a2026q3earningsrelease.htm</p>
-<p>[未確認] 一覧:
-- 90日延滞率の系列（2026Q3の0.42%のみ）、学生90日延滞0.13%の一次出典
-- 償却率の欠け（2021Q4・2022Q4・2024Q2の四半期比率。2022Q4は償却額約$46.1Mまで計算済み）
-- カード償却率2023年以降、学生ローン償却率の長期系列
-- ABS各案件の毎月延滞・損失（10-D未取得）、2026-1詳細、2026-CクラスD格付け
-- LPB契約ごとの残高・使用率、リスク保持の正確な範囲（論争対象のため一次開示の確認が必要）
-- Basepoint Capital契約とLPB拡大（中小企業・ホームエクイティ）の一次出典
-- 調達構成の四半期系列（現状2時点。financials-expansion-plan.mdのBS系列化と連動）
-- FVマークの2025年以前の系列、借り手の質（FICO・所得）の一次出典</p>
-  </div>
+  <p class="lede">資料時点 2026-12-17</p>
+
+  <section>
+    <div class="sec-head"><span class="sec-no">01</span><h2>役割</h2><span class="asof">決算ごとに確認</span></div>
+    <p class="lead-in">「貸した金は返ってきているか」と「貸す金はどこから来て、リスクは誰が持つか」を監視するページ。</p>
+    <p>決算のたびに4つを見る。延滞率（遅れ始めた割合）、償却率（返らなかった割合）、公正価値マーク（保有ローンの帳簿評価）、証券化・LPBの条件（市場がSoFiのローンをいくらで引き受けるか）。4つそろって悪化したら信用の事故。1つだけ動いたら、まず定義と金利の影響を疑う。</p>
+    <table class="big rv">
+      <thead><tr><th>見るもの</th><th>分かること</th><th>判断</th></tr></thead>
+      <tbody>
+        <tr><td>90日延滞率</td><td>事故の予告。償却より数か月先に動く</td><td>上がり続けたら数四半期後の償却上昇を前提に置く</td></tr>
+        <tr><td>償却率（定義3種）</td><td>実際に失った割合</td><td>定義をそろえて比べる。定義の差そのものが論点になる</td></tr>
+        <tr><td>FVマーク・割引率・想定デフォルト</td><td>帳簿の前提が現実と合っているか</td><td>前提が緩む方向にだけ動いていないか</td></tr>
+        <tr><td>ABSの劣後・スプレッド、LPB需要</td><td>外部市場がSoFiの審査をどう値付けするか</td><td>条件悪化は、内部数字より先に市場が疑うサイン</td></tr>
+        <tr><td>調達構成（預金／ブローカー預金／warehouse）</td><td>成長を誰の金で賄うか</td><td>ブローカー預金・warehouseの膨張は、預金成長が融資に追いつかないサイン</td></tr>
+      </tbody>
+    </table>
+    <p>主張と反論は<a href="short.html">空売り論争</a>のページに置く。このページは数字と仕組みの置き場で、主張の真偽は裁かない。</p>
+  </section>
+
+  <section>
+    <div class="sec-head"><span class="sec-no">02</span><h2>仕組み</h2><span class="asof">2026Q3</span></div>
+    <figure class="chart rv">
+      <p class="chart-title">組成から行き先までの流れ<span class="unit">経路ごとに、損を誰が負うかを併記</span></p>
+      <svg viewBox="0 0 660 360" role="img" aria-label="借り手がSoFiで組成したローンが、自社保有、LPB、証券化の3経路に分かれる流れ図。損は自社保有ではSoFi、LPBではパートナー、証券化では投資家が負う。warehouseはつなぎ調達、延滞ローン売却は4つ目の出口">
+        <defs>
+          <marker id="arw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#a7abb3"/></marker>
+        </defs>
+        <g font-family="system-ui,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">
+          <rect x="8" y="118" width="104" height="64" fill="#17181b" stroke="#2c2e33"/>
+          <text x="60" y="146" text-anchor="middle" font-size="15" font-weight="700" fill="#eceae4">借り手</text>
+          <text x="60" y="166" text-anchor="middle" font-size="11" fill="#a7abb3">アプリから申込</text>
+
+          <rect x="168" y="106" width="124" height="88" fill="#17181b" stroke="#00a2c7" stroke-width="1.5"/>
+          <text x="230" y="134" text-anchor="middle" font-size="15" font-weight="700" fill="#eceae4">SoFi</text>
+          <text x="230" y="154" text-anchor="middle" font-size="11" fill="#a7abb3">審査・組成</text>
+          <text x="230" y="172" text-anchor="middle" font-size="11" fill="#a7abb3">サービシング</text>
+
+          <line x1="112" y1="150" x2="164" y2="150" stroke="#a7abb3" stroke-width="1.5" marker-end="url(#arw)"/>
+
+          <line x1="292" y1="126" x2="344" y2="52" stroke="#a7abb3" stroke-width="1.5" marker-end="url(#arw)"/>
+          <line x1="292" y1="150" x2="344" y2="150" stroke="#a7abb3" stroke-width="1.5" marker-end="url(#arw)"/>
+          <line x1="292" y1="174" x2="344" y2="248" stroke="#a7abb3" stroke-width="1.5" marker-end="url(#arw)"/>
+
+          <rect x="348" y="18" width="304" height="68" fill="#17181b" stroke="#00a2c7"/>
+          <text x="364" y="44" font-size="14" font-weight="700" fill="#eceae4">① 自社保有</text>
+          <text x="364" y="64" font-size="11.5" fill="#a7abb3">金の出どころ: 預金（2026Q3 $51.3B）</text>
+          <text x="364" y="80" font-size="11.5" fill="#e05a4e">損を負う: SoFi（銀行）</text>
+
+          <rect x="348" y="116" width="304" height="68" fill="#17181b" stroke="#2b7f99"/>
+          <text x="364" y="142" font-size="14" font-weight="700" fill="#eceae4">② LPB</text>
+          <text x="364" y="162" font-size="11.5" fill="#a7abb3">金の出どころ: プライベートクレジット等のパートナー</text>
+          <text x="364" y="178" font-size="11.5" fill="#e05a4e">損を負う: パートナー（契約条件による）</text>
+
+          <rect x="348" y="214" width="304" height="68" fill="#17181b" stroke="#617b8a"/>
+          <text x="364" y="240" font-size="14" font-weight="700" fill="#eceae4">③ 証券化（ABS）</text>
+          <text x="364" y="260" font-size="11.5" fill="#a7abb3">金の出どころ: 債券投資家</text>
+          <text x="364" y="276" font-size="11.5" fill="#e05a4e">損を負う: 投資家（劣後から先に損失）</text>
+
+          <rect x="168" y="306" width="220" height="40" fill="none" stroke="#d9a441" stroke-dasharray="4 3"/>
+          <text x="278" y="331" text-anchor="middle" font-size="11.5" fill="#d9a441">warehouse: 保有・証券化までのつなぎ調達</text>
+          <rect x="404" y="306" width="248" height="40" fill="none" stroke="#2c2e33" stroke-dasharray="4 3"/>
+          <text x="528" y="331" text-anchor="middle" font-size="11.5" fill="#a7abb3">延滞ローン売却: 償却前の4つ目の出口</text>
+        </g>
+      </svg>
+      <figcaption>サービシング（回収・延滞対応）は3経路ともSoFiに残る。</figcaption>
+    </figure>
+
+    <table class="big rv" style="margin-top:30px">
+      <thead><tr><th>経路</th><th>金の出どころ</th><th>リスクを持つ人</th><th>SoFiの収入</th><th>見る指標</th></tr></thead>
+      <tbody>
+        <tr><td>A. 自社保有</td><td>預金（2026Q3 $51.3B）</td><td>SoFi（銀行）</td><td>金利収入（NIM 6.14%、2026Q3）</td><td>延滞・償却・FV・自己資本</td></tr>
+        <tr><td>B. 証券化（ABS）</td><td>債券投資家</td><td>投資家（劣後から先に損失）</td><td>売却益・サービシング料</td><td>劣後、スプレッド、格付け</td></tr>
+        <tr><td>C. LPB</td><td>プライベートクレジット等のパートナー</td><td>パートナー（契約条件による）</td><td>組成・紹介手数料＋サービシング料</td><td>組成額、手数料、買い手需要</td></tr>
+      </tbody>
+    </table>
+
+    <figure class="chart rv" style="margin-top:30px">
+      <p class="chart-title">Q3'26の組成と行き先<span class="unit">十億ドル</span></p>
+      <svg viewBox="0 0 660 210" role="img" aria-label="2026年Q3の組成総額16.9十億ドルの内訳は個人12.6（うちLPB3.6）、学生2.9、住宅1.4。保有残高52.5十億ドルの内訳は個人32.1、学生18.5、住宅1.8">
+        <g font-size="13" font-weight="700" fill="#eceae4">
+          <text x="0" y="30">組成 $16.9B</text>
+          <text x="0" y="118">保有残高 $52.5B</text>
+        </g>
+        <g>
+          <rect x="0" y="42" width="119" height="30" fill="#2b7f99"/>
+          <rect x="119" y="42" width="298" height="30" fill="#00a2c7"/>
+          <rect x="417" y="42" width="96" height="30" fill="#617b8a"/>
+          <rect x="513" y="42" width="47" height="30" fill="#7d8189"/>
+        </g>
+        <g font-size="11.5" fill="#eceae4">
+          <text x="8" y="61">LPB $3.6B</text>
+          <text x="127" y="61">個人（LPB以外）$9.0B</text>
+          <text x="425" y="61">学生 $2.9B</text>
+        </g>
+        <text x="521" y="88" font-size="11.5" fill="#a7abb3">住宅 $1.4B</text>
+        <g>
+          <rect x="0" y="130" width="342" height="30" fill="#00a2c7"/>
+          <rect x="342" y="130" width="197" height="30" fill="#617b8a"/>
+          <rect x="539" y="130" width="21" height="30" fill="#7d8189"/>
+        </g>
+        <g font-size="11.5" fill="#eceae4">
+          <text x="8" y="149">個人 $32.1B</text>
+          <text x="350" y="149">学生 $18.5B</text>
+        </g>
+        <text x="500" y="176" font-size="11.5" fill="#a7abb3">住宅 $1.8B</text>
+        <text x="0" y="200" font-size="11" fill="#7d8189">組成は前年比+71%。個人$12.6BのうちLPB $3.6B。住宅$1.4Bのうちホームエクイティ約40%。保有残高はFV、2026-09-30。</text>
+      </svg>
+      <figcaption>出典: Q3'26決算リリース（SEC、2026-10-27）。</figcaption>
+    </figure>
+
+    <h3 style="margin-top:34px">LPBの流れ</h3>
+    <ol>
+      <li>借り手はSoFiのアプリから申し込む。審査はSoFi基準とパートナーの適格条件（credit box）の両方にかかる。</li>
+      <li>SoFiが組成し、数日でパートナーへ売却する（forward flow）。紹介のみで組成しない形もある。</li>
+      <li>サービシングはSoFiに残り、手数料を受け取る。</li>
+      <li>パートナーが買ったローンを自ら証券化することもある（2026-C、証券化の節）。SoFi Bankがスポンサー兼サービサーの案件もある。</li>
+    </ol>
+    <p>規模と枠: LPB組成は2024年$2.1B（SoFi発表、2025-03-13）。2026Q3の売上寄与は$153.4M。枠はFortress $2B（2024-10-14）、Blue Owl最大$5B・2年（2025-03-13）、Fortress＋Edge Focus $3.2B（2025-04-17）、2026Q1新規3社$3.6B。中小企業ローン・ホームエクイティへの拡大とBasepoint Capitalとの3年・$3B契約の一次出典は［未確認］。経営陣は需要が供給を上回ると説明している。</p>
+    <p>LPBは審査と集客を売る形で、資本を使わない代わり、収入は買い手の意欲に左右される。プライベートクレジットが引き締まれば需要が減る。自社保有とLPBの配分は四半期ごとにrisk-adjusted returnで判断するとCFOが説明している。</p>
+    <h3>証券化とwarehouse</h3>
+    <p>証券化は、ローンの束を器に入れ、優先順位の違う債券（クラスA〜E等）に切って売る仕組み。損失は劣後から被る。劣後が厚いほど、投資家が要求する安全余裕が大きい。ただし超過担保（OC）との組み合わせで設計が変わるため、劣後単独では比べない。</p>
+    <p>warehouse借入は組成から保有・証券化までのつなぎ。2025年末は個人・学生とも$0、2026Q3は個人$1.09B（枠$3.7B）・学生$0.96B（枠$3.48B）。預金より高い調達で、会社試算では預金はwarehouseより145bp安い（2026Q3）。</p>
+    <p>延滞ローン売却は4つ目の出口。返済が止まったローンを償却前に売るため、見出しの償却率に損が出ない。償却率の定義が3つある理由はこれ。</p>
+  </section>
+
+  <section>
+    <div class="sec-head"><span class="sec-no">03</span><h2>信用指標</h2><span class="asof">2026Q3</span></div>
+    <h3>償却率は3つある</h3>
+    <table class="big rv">
+      <thead><tr><th>定義</th><th>中身</th><th>直近値</th></tr></thead>
+      <tbody>
+        <tr><td>見出しの年率償却率</td><td>決算リリースの見出し系列。延滞ローン売却分を含まない</td><td>個人2.26%・学生0.63%（2026Q3）</td></tr>
+        <tr><td>all-in推計</td><td>延滞売却がなかったと仮定した会社の推計</td><td>個人約3.4%（2026Q3、前年比-80bp・前期比-30bp）。2025Q3 4.2%→2026Q2 3.7%→2026Q3 3.4%</td></tr>
+        <tr><td>10-Q/10-Kの年率純償却率</td><td>会計開示系列。2024年以前はこちら</td><td>個人2020年2.29%→2021年0.99%→2022年1.86%→2023Q4 3.98%</td></tr>
+      </tbody>
+    </table>
+    <div class="rv" style="max-width:560px;margin:18px 0 6px">
+      <p class="chart-title">個人ローン償却率の対比<span class="unit">2026Q3、年率</span></p>
+      <div class="minibars"><span>報告値</span><div class="bar"><i style="--w:66%"></i></div><span class="v">2.26%</span></div>
+      <div class="minibars"><span>all-in推計</span><div class="bar"><i style="--w:100%"></i></div><span class="v">3.4%</span></div>
+      <p class="src">差は延滞ローン売却分。比べるときは定義をそろえる。</p>
+    </div>
+    <p>2021年の0.6〜1.7%は給付・猶予の時期の低さで、実力ではない。ピークは2023年末の約4%で、all-inでも3%台前半へ低下中（2026Q3時点）。カードは2022年に8.74〜11.39%と高いが、残高は小さい。</p>
+
+    <table class="big rv" style="margin-top:26px">
+      <caption>指標（2026Q3）</caption>
+      <thead><tr><th>指標</th><th>値</th><th>見方</th></tr></thead>
+      <tbody>
+        <tr><td>90日延滞率（個人）</td><td>0.42%。学生0.13%は一次出典［未確認］</td><td>償却の先行指標。系列は［未確認］で、決算ごとに1点足す</td></tr>
+        <tr><td>借り手の質</td><td>個人FICO 743・所得$150K、学生FICO 761・所得$154K</td><td>信用の低い層へ下りていない数字。申込の約70%を断る（JPM、2026-05）</td></tr>
+        <tr><td>リスク調整後マージン（個人）</td><td>約7.6%（クーポン12.8%＋組成手数料1.4%－調達3.1%－損失3.4%）</td><td>損失が想定内なら、保有するほど利益が出る構造</td></tr>
+        <tr><td>累積損失</td><td>許容上限7〜8%（会社前提）。2022Q4〜2025Q4ビンテージは残高33%残存時点で4.71%、2017年は同時点6.62%</td><td>年率よりビンテージ曲線が、審査が緩んだかに答える</td></tr>
+        <tr><td>FV前提（個人、2026-09-30）</td><td>クーポン12.78%、デフォルト想定5.10%（前期4.77%）、割引率5.56%（前期4.97%）、2年SOFR 4.75%</td><td>デフォルト想定の上昇が続くかを見る</td></tr>
+      </tbody>
+    </table>
+    <p>延滞が上がって償却が下がる形は、売却で償却を先送りしている疑いの形になる。裁定は<a href="short.html">空売り論争</a>のページに置く。</p>
+
+    <h3>FVマーク</h3>
+    <table class="big rv">
+      <thead><tr><th>時点</th><th>個人</th><th>学生</th><th>住宅</th></tr></thead>
+      <tbody>
+        <tr><td>2025年（空売りレポート引用値）</td><td>106.4</td><td>—</td><td>—</td></tr>
+        <tr><td>2026Q1</td><td>105.4%</td><td>105.2%</td><td>—</td></tr>
+        <tr><td>2026Q2</td><td>104.7%</td><td>前期比-85bp</td><td>—</td></tr>
+        <tr><td>2026Q3</td><td>103.3%</td><td>101.9%</td><td>101.5%</td></tr>
+      </tbody>
+    </table>
+    <p>2026Q3は金利上昇で、累積含み益が$2.03B（6月末）から$1.40B（9月末）へ減った。FV損失$800M超をヘッジ益約$734Mがほぼ相殺した。マークの低下は今のところ金利で説明がつく範囲で、監視点はデフォルト想定5.10%への上昇。想定が上がり続ければ、低下の理由が金利から信用へ移ったサインになる。</p>
+  </section>
+
+  <section>
+    <div class="sec-head"><span class="sec-no">04</span><h2>証券化</h2><span class="asof">2026年の個人ローンABS（SCLP）</span></div>
+    <table class="big rv">
+      <thead><tr><th>案件</th><th>時期・規模</th><th>構造</th><th>読み方</th></tr></thead>
+      <tbody>
+        <tr><td>2026-1</td><td>Fitchプレセール2026-01-13</td><td>裁量型</td><td>詳細［未確認］</td></tr>
+        <tr><td>2026-2</td><td>Fitch格付け2026-05-07</td><td>A AAA(sf)〜C A(sf)</td><td>最上位AAA維持</td></tr>
+        <tr><td>2026-3</td><td>Fitchプレセール2026-06-17</td><td>A AAA／B AA／C A</td><td>同上</td></tr>
+        <tr><td>2026-C</td><td>S&amp;Pプレセール2026-08-10、クロージング2026-08-19、プール約$500M</td><td>A〜E（68.6／7.9／7.3／8.0／4.3%）。劣後A 27.60%・B 19.65%・C 12.35%・D 4.30%。OC当初3.80%→目標8.05%、準備金0.48%。S&amp;P想定累積デフォルト8.9%。格付けA AAA／B AA／C A／E BB(sf)、Dは［未確認］</td><td>LPBで売ったローンを買い手が再証券化する形。劣後は2019〜2021年（A 18〜22.5%）より厚いが、OCが薄い分の補い。S&amp;P想定8.9%は会社の累積想定7〜8%より保守的</td></tr>
+        <tr><td>2026-4</td><td>2026-09-23クロージング予定、$460M、主幹事J.P. Morgan</td><td>S&amp;P・Fitch。加重平均スプレッド83bp（LPB担保で8件目）</td><td>スプレッドは市場の値付け。次回で広がるかが監視点</td></tr>
+      </tbody>
+    </table>
+    <p class="src">出典: Fitch・S&amp;P・ASR（2026-09-16）。毎月の延滞・損失（10-D）は未取得［未確認］。</p>
+
+    <figure class="chart rv" style="margin-top:26px">
+      <p class="chart-title">2026-Cのクラス構成<span class="unit">プールに対する割合 ／ 損失はE側（劣後）から被る</span></p>
+      <svg viewBox="0 0 660 120" role="img" aria-label="2026-Cのクラス構成。A68.6パーセント、B7.9、C7.3、D8.0、E4.3。損失は劣後のE側から先に被る">
+        <defs>
+          <marker id="arw2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#e05a4e"/></marker>
+        </defs>
+        <g>
+          <rect x="0" y="30" width="385" height="34" fill="#00a2c7"/>
+          <rect x="385" y="30" width="44" height="34" fill="#2b7f99"/>
+          <rect x="429" y="30" width="41" height="34" fill="#617b8a"/>
+          <rect x="470" y="30" width="45" height="34" fill="#d9a441"/>
+          <rect x="515" y="30" width="24" height="34" fill="#c22e3e"/>
+        </g>
+        <g font-size="11.5" fill="#eceae4" font-family="system-ui,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">
+          <text x="8" y="51">A 68.6%</text>
+          <text x="389" y="20">B 7.9%</text>
+          <text x="433" y="82">C 7.3%</text>
+          <text x="466" y="20">D 8.0%</text>
+          <text x="505" y="82">E 4.3%</text>
+        </g>
+        <line x1="610" y1="47" x2="548" y2="47" stroke="#e05a4e" stroke-width="1.5" marker-end="url(#arw2)"/>
+        <text x="655" y="40" text-anchor="end" font-size="11.5" fill="#e05a4e">損失はこちらから</text>
+        <text x="0" y="108" font-size="11" fill="#7d8189">各クラスの構成比の合計は96.1%。劣後はA 27.60%・B 19.65%・C 12.35%・D 4.30%。</text>
+      </svg>
+      <figcaption>優先順位はAが最も高く、Eが最も低い。損失が出るとEから順に被る。</figcaption>
+    </figure>
+  </section>
+
+  <section>
+    <div class="sec-head"><span class="sec-no">05</span><h2>調達構成</h2><span class="asof">2025-12-31 → 2026-09-30</span></div>
+    <figure class="chart rv">
+      <p class="chart-title">調達構成の変化<span class="unit">十億ドル ／ 預金のうちブローカー経由分を分けて表示、warehouseは預金の外</span></p>
+      <svg viewBox="0 0 660 190" role="img" aria-label="調達構成。2025年末は預金37.51のうちブローカー経由1.40、warehouseゼロ。2026年9月末は預金51.33のうちブローカー経由7.81、warehouse合計2.05">
+        <g font-size="13" font-weight="700" fill="#eceae4">
+          <text x="0" y="28">2025年末</text>
+          <text x="0" y="98">2026年9月末</text>
+        </g>
+        <g>
+          <rect x="0" y="40" width="379" height="30" fill="#00a2c7"/>
+          <rect x="379" y="40" width="15" height="30" fill="#c22e3e"/>
+        </g>
+        <g>
+          <rect x="0" y="110" width="457" height="30" fill="#00a2c7"/>
+          <rect x="457" y="110" width="82" height="30" fill="#c22e3e"/>
+          <rect x="539" y="110" width="21" height="30" fill="#d9a441"/>
+        </g>
+        <g font-size="11.5" fill="#eceae4" font-family="system-ui,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">
+          <text x="8" y="59">預金（ブローカー以外）$36.11B</text>
+          <text x="8" y="129">預金（ブローカー以外）$43.52B</text>
+          <text x="461" y="102">ブローカー $7.81B</text>
+        </g>
+        <g font-size="11.5" fill="#a7abb3">
+          <text x="383" y="86">ブローカー $1.40B</text>
+          <text x="500" y="156">warehouse $2.05B</text>
+        </g>
+        <g font-size="12" fill="#a7abb3">
+          <rect x="330" y="168" width="12" height="12" fill="#00a2c7"/><text x="348" y="179">預金</text>
+          <rect x="410" y="168" width="12" height="12" fill="#c22e3e"/><text x="428" y="179">ブローカー経由預金</text>
+          <rect x="560" y="168" width="12" height="12" fill="#d9a441"/><text x="578" y="179">warehouse</text>
+        </g>
+      </svg>
+      <figcaption>預金合計は$37.51Bから$51.33Bへ増えた。増分の中心はブローカー経由と定期で、どちらも2025年末は$1B台だった。</figcaption>
+    </figure>
+
+    <table class="big rv" style="margin-top:28px">
+      <thead><tr><th>項目</th><th>2025-12-31</th><th>2026-09-30</th></tr></thead>
+      <tbody>
+        <tr><td>預金合計</td><td>$37.51B</td><td>$51.33B</td></tr>
+        <tr><td>うち定期預金</td><td>$1.24B</td><td>$7.65B</td></tr>
+        <tr><td>うちブローカー経由預金</td><td>$1.40B</td><td>$7.81B</td></tr>
+        <tr><td>warehouse（個人／学生）</td><td>$0／$0</td><td>$1.09B／$0.96B</td></tr>
+        <tr><td>総自己資本比率</td><td>22.9%</td><td>17.0%</td></tr>
+        <tr><td>銀行CET1</td><td>17.60%（前年）</td><td>14.86%</td></tr>
+      </tbody>
+    </table>
+    <p class="src">出典: Q3'26決算資料、CET1は2026Q3コールレポート。規制最低は10.5%（Q3'26電話会議）。</p>
+    <p>預金は増えたが、増分の質が変わった。ブローカー経由と定期は金利で集まる預金で、粘着性が違う。CEOはブローカー預金のほうがSoFi Money預金より安いと説明している（Q3'26電話会議）。安さと粘着性の選択で、構成比がどこで止まるかを見る。経営陣は2027年計画に増資は不要とし、13.5%の比率で約$29Bのリスク資産を追加で持てると試算している。2028-01-01施行の新資本規則で消費者ローンのリスクウェイトは100%から90%になる。施行までの自己資本比率の底が監視点。</p>
+
+    <h3>監視リスト</h3>
+    <table class="big rv">
+      <thead><tr><th>見るもの</th><th>悪化のサイン</th></tr></thead>
+      <tbody>
+        <tr><td>all-in償却率（個人）</td><td>3%台後半への上昇</td></tr>
+        <tr><td>90日延滞率</td><td>0.42%から明確に上がる</td></tr>
+        <tr><td>FVマーク（個人）</td><td>100%割れ</td></tr>
+        <tr><td>デフォルト想定</td><td>5.10%からさらに上がる</td></tr>
+        <tr><td>ブローカー預金比率</td><td>預金の2割超</td></tr>
+        <tr><td>warehouse使用率</td><td>枠に対する比率の上昇</td></tr>
+        <tr><td>LPB組成比率</td><td>買い手需要の減退で自社保有に滞留</td></tr>
+        <tr><td>ABS劣後・想定デフォルト</td><td>新規案件でさらに厚く・高くなる</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <div class="sec-head"><span class="sec-no">06</span><h2>出典</h2><span class="asof">確認日 2026-12-17</span></div>
+    <ul>
+      <li>Q3'26決算リリース（SEC、2026-10-27）— <a href="https://www.sec.gov/Archives/edgar/data/1818874/000181887426000065/a2026q3earningsrelease.htm">sec.gov</a>。組成、保有残高、償却率、FV前提、調達構成の出典。</li>
+      <li>SoFi発表（2025-03-13）— Blue Owl最大$5Bの枠、LPBの定義、2024年組成$2.1B。<a href="https://www.sofi.com/newsroom/sofi-expands-loan-platform-business-5-billion-agreement-blue-owl-capital-funds/">sofi.com</a></li>
+      <li>Fitch・S&amp;Pのプレセールと格付け、ASR（2026-09-16）— 2026年のABS各案件の構造と格付け。</li>
+      <li>2026Q3コールレポート — 銀行CET1 14.86%。</li>
+      <li>Q3'26決算電話会議、Q2'26決算電話会議、JPM会議（2026-05）、GS Communacopia — 経営陣とCFOの説明。</li>
+      <li>Covenant Lite #38（2025-09-29、二次出典）— LPBの流れの詳細。<a href="https://covenantlite.substack.com/p/covenant-lite-38-fortress-and-blue">covenantlite.substack.com</a></li>
+    </ul>
+    <p>分からない所は本文に［未確認］と書いた。推測では埋めていない。</p>
+  </section>
 </div>
     </main>
     <footer class="footer">
