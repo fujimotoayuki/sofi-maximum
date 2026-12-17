@@ -1,5 +1,6 @@
 (function () {
   "use strict";
+  document.documentElement.classList.add("js");
 
   var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
@@ -196,8 +197,24 @@
     }
   };
 
+  function initReveal() {
+    var targets = document.querySelectorAll(".rv, figure.chart, .pmeter, .kpis, .kpi-grid, .q4strip");
+    if (!targets.length) return;
+    if (reduce || !("IntersectionObserver" in window)) {
+      targets.forEach(function (el) { el.classList.add("in"); });
+      return;
+    }
+    var obs = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) { e.target.classList.add("in"); obs.unobserve(e.target); }
+      });
+    }, { threshold: 0.12 });
+    targets.forEach(function (el) { obs.observe(el); });
+  }
+
   function boot() {
     initNav();
+    initReveal();
     initCount();
     initFilters();
     initSort();

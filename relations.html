@@ -1,0 +1,922 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>関係マップ — SOFI MAXIMUM</title>
+  <meta name="description" content="SoFiと関係を持つ企業・組織78団体の一覧と、関係の種類ごとの整理。">
+  <meta name="theme-color" content="#0e0e10">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=Noto+Sans+JP:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">本文へスキップ</a>
+  <header class="topbar">
+    <a class="brand" href="index.html">
+  <svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true">
+    <rect width="32" height="32" rx="8" fill="#0e0e10"></rect>
+    <rect x="1" y="1" width="30" height="30" rx="7" fill="none" stroke="#00A2C7" stroke-width="1.5"></rect>
+    <path d="M6.5 22.5 12 9.5l4 7 4-7 5.5 13" fill="none" stroke="#45b8d4" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"></path>
+  </svg>
+  <span><strong>SOFI <span>MAXIMUM</span></strong></span>
+</a>
+    <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="rail">メニュー</button>
+  </header>
+  <div class="backdrop" id="backdrop" hidden></div>
+  <aside class="rail" id="rail">
+    <a class="brand" href="index.html">
+  <svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true">
+    <rect width="32" height="32" rx="8" fill="#0e0e10"></rect>
+    <rect x="1" y="1" width="30" height="30" rx="7" fill="none" stroke="#00A2C7" stroke-width="1.5"></rect>
+    <path d="M6.5 22.5 12 9.5l4 7 4-7 5.5 13" fill="none" stroke="#45b8d4" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"></path>
+  </svg>
+  <span><strong>SOFI <span>MAXIMUM</span></strong></span>
+</a>
+    <p class="asof-rail">資料時点 2026-12-17</p>
+    <p class="nav-group">見る</p>
+    <a class="navlink" href="index.html">ホーム</a>
+    <a class="navlink" href="beginner.html">はじめてのSoFi</a>
+    <a class="navlink" href="outlook.html">今後の見立て</a>
+    <a class="navlink" href="executive.html">経営サマリー</a>
+    <a class="navlink" href="short.html">空売り論争</a>
+    <a class="navlink" href="calendar.html">カレンダー</a>
+    <p class="nav-group">数字</p>
+    <a class="navlink" href="financials.html">財務</a>
+    <a class="navlink" href="earnings.html">決算アーカイブ</a>
+    <a class="navlink" href="credit.html">信用と証券化</a>
+    <a class="navlink" href="competitors.html">競合</a>
+    <a class="navlink" href="altdata.html">アルトデータ</a>
+    <p class="nav-group">事業</p>
+    <a class="navlink" href="products.html">商品</a>
+    <a class="navlink" href="press.html">2026年の発表</a>
+    <a class="navlink" href="partners.html">提携</a>
+    <a class="navlink" href="relations.html" aria-current="page">関係マップ</a>
+    <a class="navlink" href="stadium.html">スタジアム</a>
+    <a class="navlink" href="history.html">歴史</a>
+    <p class="nav-group">人</p>
+    <a class="navlink" href="consumer.html">消費者の声</a>
+    <a class="navlink" href="community.html">コミュニティ</a>
+    <a class="navlink" href="sentiment.html">投資家</a>
+    <a class="navlink" href="analysts.html">アナリスト</a>
+    <a class="navlink" href="holders.html">株主とSEC</a>
+    <a class="navlink" href="ceo.html">CEOの声</a>
+    <a class="navlink" href="careers.html">働く</a>
+    <a class="navlink" href="legal.html">法務・規制</a>
+    <a class="navlink" href="culture.html">文化・ESG</a>
+    <p class="nav-group">資料</p>
+    <a class="navlink" href="sources.html">出典と方法</a>
+    </aside>
+  <div class="mainwrap">
+    <main id="main">
+<div class="page">
+  <p class="kicker">Relations</p>
+  <h1>関係マップ</h1>
+  <div class="doc">
+<p>作成： 2026-12-17。材料は partners-stadium-history-rewrite.md、competitors-rewrite.md、products-rewrite.md、credit-rewrite.md、history-rewrite.md と KB 02・14。規制当局（OCC・FRB・FDIC・SEC 等）は対象外。民間企業・組織のみ。
+目的： 会社名が出てきたら「何の会社か」と「SoFi とどう繋がっているか」が分かる土台。数字は時点つき。不明は [未確認]。</p>
+<h2>数え方</h2>
+<ul>
+<li>収録は <strong>78 団体</strong>（重複は主分類で1回だけ数える）。</li>
+<li>関係は複合する会社が多い。主分類の表に置き、副次的な関係は「関係」欄に併記する。複合の代表は Chime（元 Tech 顧客＋主口座競合）、Robinhood（元 Tech 顧客＋投資競合）、Dave（現 Tech 顧客＋主口座競合）。</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>関係の種類</th>
+<th>件数</th>
+<th>中身</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>被買収（SoFi が買った会社）</td>
+<td>9</td>
+<td>Galileo、Technisys、Golden Pacific、Zenbanx、Wyndham、Composer、Peach、Lantern、8 Limited</td>
+</tr>
+<tr>
+<td>LPB パートナー（ローンの買い手）</td>
+<td>4</td>
+<td>Fortress、Blue Owl、Edge Focus、Basepoint</td>
+</tr>
+<tr>
+<td>決済・送金・暗号資産の網</td>
+<td>5</td>
+<td>Mastercard、Payward（Kraken）、Lightspark、Orbi、Coinbase</td>
+</tr>
+<tr>
+<td>投資の相手（ファンド提供・移管）</td>
+<td>14</td>
+<td>ARK、KKR、Carlyle、Franklin Templeton、Cashmere、Fundrise、Liberty Street、Templum、Pomona、StepStone、BlackRock、CAZ、AngelList、Capitalize</td>
+</tr>
+<tr>
+<td>保険・スコア等の商品提携</td>
+<td>2</td>
+<td>Prudential、FICO</td>
+</tr>
+<tr>
+<td>Tech の現顧客（公開分）</td>
+<td>8</td>
+<td>Dave、MoneyLion、NorthOne、MyBambu、Mercantil Banco、Fundbox、LoanPro、Busykid（実数は約200社、2026-10-08発表）</td>
+</tr>
+<tr>
+<td>競合</td>
+<td>20</td>
+<td>下記 §7。うち Chime・Robinhood は元 Tech 顧客でもある</td>
+</tr>
+<tr>
+<td>買収打診（不成立）</td>
+<td>1</td>
+<td>Column</td>
+</tr>
+<tr>
+<td>スタジアム関係</td>
+<td>7</td>
+<td>Rams、Chargers、Kroenke 側所有会社、American Airlines、PepsiCo、Samsung、YouTube</td>
+</tr>
+<tr>
+<td>出資者・上場の相手</td>
+<td>6</td>
+<td>SoftBank、Silver Lake、Third Point、Discovery Capital、Renren、Social Capital Hedosophia V</td>
+</tr>
+<tr>
+<td>その他の提携</td>
+<td>2</td>
+<td>Spring EQ、Vivian Tu</td>
+</tr>
+<tr>
+<td><strong>合計</strong></td>
+<td><strong>78</strong></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>「登場ページ」の略号： 商品＝products、提携＝partners、競合＝competitors、信用＝credit、歴史＝history、スタ＝stadium、見立て＝outlook。</p>
+<hr />
+<h2>1. 被買収 — SoFi の体の一部になった会社</h2>
+<table>
+<thead>
+<tr>
+<th>会社名</th>
+<th>何の会社か</th>
+<th>関係</th>
+<th>要点</th>
+<th>登場ページ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Galileo</td>
+<td>カード発行・口座処理の API 基盤（米）</td>
+<td>被買収（2020、$1.2B、現金＋株式）</td>
+<td>Tech Platform の核。基盤上の口座数 140.4M（Q3'26）。2026年に SoFi Tech Solutions へ改名の流れ</td>
+<td>商品、提携、歴史、競合</td>
+</tr>
+<tr>
+<td>Technisys</td>
+<td>中南米発のコアバンキング。Cyberbank を持つ</td>
+<td>被買収（2022-03、約$1.1B・全額株式）</td>
+<td>Galileo にコアが付き基盤が「一式」になった。2023年 Q3 にのれん減損 約$247M</td>
+<td>商品、歴史</td>
+</tr>
+<tr>
+<td>Golden Pacific Bancorp</td>
+<td>ユタ州の小規模銀行</td>
+<td>被買収（2022-02、$22.3M）</td>
+<td>銀行免許の器。SoFi Bank, N.A. はここから発足。一番安く一番効いた買収</td>
+<td>歴史</td>
+</tr>
+<tr>
+<td>Zenbanx</td>
+<td>モバイル銀行口座の技術会社</td>
+<td>被買収（2017-02、約$100M・株式）</td>
+<td>銀行口座への布石。口座自体は同年8月に閉鎖</td>
+<td>歴史</td>
+</tr>
+<tr>
+<td>Wyndham Capital Mortgage</td>
+<td>住宅ローンの組成会社</td>
+<td>被買収（2023-04、金額 [未確認]）</td>
+<td>住宅ローンの組成能力の取り込み</td>
+<td>歴史、商品</td>
+</tr>
+<tr>
+<td>Composer</td>
+<td>言葉で投資戦略を作る AI 投資プラットフォーム（カナダ）</td>
+<td>被買収（2026 Q2、Peach と合計 約$70.1M）</td>
+<td>Composer by SoFi として Invest の商品に。決算では課税口座と IRA の2商品として数える</td>
+<td>商品、歴史</td>
+</tr>
+<tr>
+<td>Peach Finance</td>
+<td>クラウド型のローン管理・回収の基盤</td>
+<td>被買収（2026 Q2、Composer と合計 約$70.1M）</td>
+<td>SoFi Tech Solutions の傘に入り、貸し手向けに販売</td>
+<td>商品、歴史</td>
+</tr>
+<tr>
+<td>Lantern by SoFi</td>
+<td>融資・保険の比較サイト</td>
+<td>被買収（2019）</td>
+<td>SoFi が所有する比較サイト。自社の金利商品ではない</td>
+<td>商品、歴史</td>
+</tr>
+<tr>
+<td>8 Limited</td>
+<td>香港の投資プラットフォーム</td>
+<td>被買収（過去）</td>
+<td>現状は [未確認]。海外展開の残り香</td>
+<td>提携、歴史</td>
+</tr>
+</tbody>
+</table>
+<h2>2. LPB パートナー — SoFi が組んだローンを買う側</h2>
+<p>LPB（Loan Platform Business）： SoFi が自社基準で組成し、ローンを第三者へ渡して手数料を得る形。リスクは買い手が持つ。組成は Q3'26 に $3.8B、売上寄与 $153.4M。</p>
+<table>
+<thead>
+<tr>
+<th>会社名</th>
+<th>何の会社か</th>
+<th>関係</th>
+<th>要点</th>
+<th>登場ページ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Fortress Investment Group</td>
+<td>プライベートクレジット大手の運用会社</td>
+<td>LPB 買い手</td>
+<td>$2B の枠（2024-10）。資本を使わない融資モデルはここから始まった</td>
+<td>信用、提携、歴史</td>
+</tr>
+<tr>
+<td>Blue Owl Capital</td>
+<td>プライベートクレジットの運用会社</td>
+<td>LPB 買い手</td>
+<td>最大 $5B・2年（2025-03-13 発表）</td>
+<td>信用、提携</td>
+</tr>
+<tr>
+<td>Edge Focus</td>
+<td>消費者信用に特化した投資会社</td>
+<td>LPB 買い手</td>
+<td>Fortress と共同で $3.2B（2025-04-17）</td>
+<td>信用</td>
+</tr>
+<tr>
+<td>Basepoint Capital</td>
+<td>消費者ローン等への貸し手・投資会社</td>
+<td>LPB 買い手</td>
+<td>3年・$3B の契約は Q2'26 電話会議由来の記載で、一次出典は [未確認]</td>
+<td>信用</td>
+</tr>
+</tbody>
+</table>
+<p>ほか、2026年前半に新規3社と合計 $3.6B 超の契約（相手の社名は未公表）。共同証券化 SCLP は LPB で売ったローンが買い手側で再証券化される形で、2026年は5案件（信用ページ §5）。</p>
+<h2>3. 決済・送金・暗号資産の網</h2>
+<table>
+<thead>
+<tr>
+<th>会社名</th>
+<th>何の会社か</th>
+<th>関係</th>
+<th>要点</th>
+<th>登場ページ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Mastercard</td>
+<td>国際カードネットワーク</td>
+<td>提携（決済網）</td>
+<td>SoFiUSD を Mastercard 網で決済に使う提携（2026-03-03）。国法銀行として初のステーブルコイン決済稼働（2026-09-22）。Orbi のカード基盤でも共同</td>
+<td>商品、提携</td>
+</tr>
+<tr>
+<td>Payward（Kraken）</td>
+<td>暗号資産取引所 Kraken の運営会社</td>
+<td>提携（相互）</td>
+<td>Payward が SoFi Exchange Network に参加し Kraken に SoFiUSD を上場（2026-09-03）。SoFi は Kraken Prime を執行・流動性に使う。Big Business Banking の顧客でもある</td>
+<td>提携</td>
+</tr>
+<tr>
+<td>Lightspark</td>
+<td>Bitcoin Lightning 網の送金インフラ会社</td>
+<td>提携（送金）</td>
+<td>国際送金を UMA で。米ドル→BTC→現地通貨、当初メキシコ向け（2025-08-19）</td>
+<td>商品、提携</td>
+</tr>
+<tr>
+<td>Orbi</td>
+<td>メキシコのフィンテック</td>
+<td>顧客＋提携</td>
+<td>SoFi Tech Solutions と Mastercard が暗号資産連動カードの基盤（BIN スポンサー・発行処理）を担う（2026-10-08）</td>
+<td>提携、商品</td>
+</tr>
+<tr>
+<td>Coinbase</td>
+<td>暗号資産取引所</td>
+<td>提携（過去）</td>
+<td>2019年の暗号資産取引開始時の提携先。現在の SoFi Crypto は自社提供（2025 Q4 再開）で、現行の関係は [未確認]</td>
+<td>歴史</td>
+</tr>
+</tbody>
+</table>
+<h2>4. 投資の相手 — SoFi Invest の中身を作っている会社</h2>
+<p>SoFi Invest のオルタナティブ・私募ファンドは、ほぼ提携先のファンドでできている。</p>
+<table>
+<thead>
+<tr>
+<th>会社名</th>
+<th>何の会社か</th>
+<th>関係</th>
+<th>要点</th>
+<th>登場ページ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ARK Invest</td>
+<td>テーマ型 ETF・私募の運用会社</td>
+<td>ファンド提供</td>
+<td>私募クレジット・不動産・未公開株のファンド群を会員向けに提供（2025-01 開始の群）</td>
+<td>提携、商品</td>
+</tr>
+<tr>
+<td>KKR</td>
+<td>大手オルタナティブ運用会社</td>
+<td>ファンド提供</td>
+<td>同上</td>
+<td>提携、商品</td>
+</tr>
+<tr>
+<td>Carlyle</td>
+<td>大手オルタナティブ運用会社</td>
+<td>ファンド提供</td>
+<td>同上</td>
+<td>提携、商品</td>
+</tr>
+<tr>
+<td>Franklin Templeton</td>
+<td>大手資産運用会社</td>
+<td>ファンド提供</td>
+<td>同上</td>
+<td>提携、商品</td>
+</tr>
+<tr>
+<td>Cashmere Fund</td>
+<td>未公開株ファンド</td>
+<td>ファンド提供</td>
+<td>OpenAI、SpaceX、Epic Games 等へのエクスポージャー。最低 $10 から（2025-07-08）</td>
+<td>提携</td>
+</tr>
+<tr>
+<td>Fundrise</td>
+<td>不動産・未公開株の投資プラットフォーム</td>
+<td>ファンド提供</td>
+<td>同上（2025-07-08）</td>
+<td>提携</td>
+</tr>
+<tr>
+<td>Liberty Street Advisors</td>
+<td>未公開株ファンドの運用会社</td>
+<td>ファンド提供</td>
+<td>同上（2025-07-08）</td>
+<td>提携</td>
+</tr>
+<tr>
+<td>Templum</td>
+<td>未公開株の取引基盤</td>
+<td>基盤提供</td>
+<td>Cosmos Fund 経由で SpaceX、Databricks、xAI 等（2025年）</td>
+<td>提携</td>
+</tr>
+<tr>
+<td>Pomona Capital</td>
+<td>セカンダリー特化の運用会社</td>
+<td>ファンド提供</td>
+<td>Templum 経由のファンド群に含まれる</td>
+<td>提携</td>
+</tr>
+<tr>
+<td>StepStone Group</td>
+<td>プライベート市場の運用会社</td>
+<td>ファンド提供</td>
+<td>同上</td>
+<td>提携</td>
+</tr>
+<tr>
+<td>BlackRock</td>
+<td>世界最大の資産運用会社</td>
+<td>共同開発</td>
+<td>ロボアドバイザーを共同で再構築。オルタナティブを含むポートフォリオ（2024-11 再開）</td>
+<td>提携、商品</td>
+</tr>
+<tr>
+<td>CAZ Investments</td>
+<td>プライベート市場ファンドの運用会社</td>
+<td>ファンド提供</td>
+<td>プライベート市場の拡充（2026-08-05）</td>
+<td>提携、商品</td>
+</tr>
+<tr>
+<td>AngelList Asset Management</td>
+<td>スタートアップ投資基盤 AngelList の運用部門</td>
+<td>ファンド提供</td>
+<td>同上（2026-08-05）</td>
+<td>提携、商品</td>
+</tr>
+<tr>
+<td>Capitalize</td>
+<td>401(k) ロールオーバーの移管サービス</td>
+<td>提携（移管）</td>
+<td>退職口座の移管を無料で代行。IRA の1%マッチと組み合わさる</td>
+<td>商品、提携</td>
+</tr>
+</tbody>
+</table>
+<h2>5. 保険・スコア等の商品提携</h2>
+<table>
+<thead>
+<tr>
+<th>会社名</th>
+<th>何の会社か</th>
+<th>関係</th>
+<th>要点</th>
+<th>登場ページ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Prudential</td>
+<td>大手生命保険会社</td>
+<td>商品提供</td>
+<td>アプリ内で定期生命保険 SimplyTerm を販売（2026-10-21）。見積もり・申込の体験は SoFi が運営。契約条件は [未確認]</td>
+<td>商品、提携</td>
+</tr>
+<tr>
+<td>FICO</td>
+<td>信用スコアの会社</td>
+<td>提携</td>
+<td>SoFi Bank が FICO Preferred Program に参加し、住宅ローンのスコアを提供（2026-12-01）</td>
+<td>商品、提携</td>
+</tr>
+</tbody>
+</table>
+<h2>6. Tech の顧客 — 基盤を買っている会社</h2>
+<p>SoFi Tech Solutions（Galileo＋Technisys＋Peach）の顧客。実数は約200社（2026-10-08 発表）、公開分は19社。ここでは原稿で名前が確認できた8社＋Orbi（§3）を置く。</p>
+<table>
+<thead>
+<tr>
+<th>会社名</th>
+<th>何の会社か</th>
+<th>関係</th>
+<th>要点</th>
+<th>登場ページ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Dave</td>
+<td>小口立替（ExtraCash）中心のフィンテック</td>
+<td>顧客（現行）。主口座では競合</td>
+<td>銀行機能は提携銀行経由。SoFi の基盤を使いながら個人向けでは競合する複合関係</td>
+<td>提携、競合</td>
+</tr>
+<tr>
+<td>MoneyLion</td>
+<td>個人向け金融アプリ</td>
+<td>顧客（現行）</td>
+<td>公開顧客19社の一角</td>
+<td>提携</td>
+</tr>
+<tr>
+<td>NorthOne</td>
+<td>中小企業向けバンキング</td>
+<td>顧客（現行）</td>
+<td>同上</td>
+<td>提携</td>
+</tr>
+<tr>
+<td>MyBambu</td>
+<td>ヒスパニック層向け金融アプリ</td>
+<td>顧客（現行）</td>
+<td>同上</td>
+<td>提携</td>
+</tr>
+<tr>
+<td>Mercantil Banco</td>
+<td>中南米系の銀行</td>
+<td>顧客（現行）</td>
+<td>Technisys 由来の中南米顧客基盤の側</td>
+<td>提携</td>
+</tr>
+<tr>
+<td>Fundbox</td>
+<td>中小企業向け与信プラットフォーム</td>
+<td>顧客（現行）</td>
+<td>公開顧客19社の一角</td>
+<td>提携</td>
+</tr>
+<tr>
+<td>LoanPro</td>
+<td>ローン管理ソフトウェア</td>
+<td>顧客（現行）</td>
+<td>同上</td>
+<td>提携</td>
+</tr>
+<tr>
+<td>Busykid</td>
+<td>子ども向けデビット・金融教育</td>
+<td>顧客（現行）</td>
+<td>同上</td>
+<td>提携</td>
+</tr>
+</tbody>
+</table>
+<p>過去の顧客： Chime、Robinhood、Monzo、Wise（いずれも離脱。Monzo・Wise は英国系フィンテック）。大口離脱の構図は競合ページ §3-F と見立てに記載。
+SoFi 本体自身も顧客である： FedNow の送金・受取を Galileo が実現（2026-04-13）。</p>
+<h2>7. 競合 — 戦場ごとに相手が違う</h2>
+<p>分類は競合原稿の6分類（A 主口座／B 大手銀行／C 投資／D 融資特化／E 決済／F B2B 基盤）。数字は Q3'26 時点が中心。</p>
+<table>
+<thead>
+<tr>
+<th>会社名</th>
+<th>何の会社か</th>
+<th>関係（分類）</th>
+<th>要点</th>
+<th>登場ページ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Chime</td>
+<td>最大級のネオバンク</td>
+<td>競合 A。元 Tech 顧客</td>
+<td>アクティブ会員1,090万人（Q3'26）。Galileo から自社基盤 ChimeCore へ移行し2025年末に離脱完了。Stride Bank を $590M で買収合意し自社銀行化へ</td>
+<td>競合、提携、見立て</td>
+</tr>
+<tr>
+<td>Block（Cash App／Square）</td>
+<td>決済・個人金融の複合企業</td>
+<td>競合 A・E</td>
+<td>Cash App の主口座アクティブ940万人（2026-09）。Marqeta の売上の約41%を占める顧客でもある</td>
+<td>競合</td>
+</tr>
+<tr>
+<td>Nu（Nubank）</td>
+<td>中南米最大のデジタル銀行</td>
+<td>競合 A</td>
+<td>2026-09-10 に米国開始（預金は Lead Bank 保有、APY 3.50%）。国法銀行免許は条件付き承認・未開業</td>
+<td>競合</td>
+</tr>
+<tr>
+<td>Revolut</td>
+<td>英国のフィンテック大手</td>
+<td>競合 A</td>
+<td>米国は提携銀行経由で約100万人 [二次出典]。国法銀行免許は条件付き予備承認（2026-09-02）</td>
+<td>競合</td>
+</tr>
+<tr>
+<td>JPMorgan Chase</td>
+<td>米国最大の銀行</td>
+<td>競合 B</td>
+<td>預金 $2,780.8B（Q3'26、全社）。SoFi の約54倍。規模でなく「若い優良層の最初の口座」で競合</td>
+<td>競合</td>
+</tr>
+<tr>
+<td>Capital One</td>
+<td>カードに強い大手銀行</td>
+<td>競合 B</td>
+<td>Q3'26 売上 $16.3B、カード融資 $276.4B。Discover 統合中</td>
+<td>競合</td>
+</tr>
+<tr>
+<td>Ally Financial</td>
+<td>オンライン中心の大手銀行</td>
+<td>競合 B</td>
+<td>個人預金 $142B、預金者360万人（Q3'26）</td>
+<td>競合</td>
+</tr>
+<tr>
+<td>Robinhood</td>
+<td>投資アプリ大手</td>
+<td>競合 C。元 Tech 顧客</td>
+<td>預かり資産 $363B（2026-11）。Robinhood Banking は Gold 会員限定・預金は提携銀行保有</td>
+<td>競合、提携</td>
+</tr>
+<tr>
+<td>Wealthfront</td>
+<td>ロボアドバイザー大手</td>
+<td>競合 C</td>
+<td>投資・現金口座で SoFi Invest と重なる</td>
+<td>競合</td>
+</tr>
+<tr>
+<td>Affirm</td>
+<td>BNPL（後払い）大手</td>
+<td>競合 D</td>
+<td>GMV $14.4B（2026年7〜9月）、カード保有者600万人。組成は提携銀行</td>
+<td>競合</td>
+</tr>
+<tr>
+<td>Upstart</td>
+<td>AI 融資プラットフォーム</td>
+<td>競合 D</td>
+<td>Q3'26 組成 $4.1B、提携先は銀行・信用組合100超。LPB の買い手資金でも競合</td>
+<td>競合、信用</td>
+</tr>
+<tr>
+<td>Happen（旧 LendingClub）</td>
+<td>個人ローン＋自社銀行</td>
+<td>競合 D</td>
+<td>Q3'26 組成 $3.3B、預金 $11.5B。SoFi と形が最も近い相手</td>
+<td>競合</td>
+</tr>
+<tr>
+<td>PayPal</td>
+<td>決済・ウォレット大手</td>
+<td>競合 E</td>
+<td>直近の事業数字は競合原稿で未取得 [未確認]</td>
+<td>競合</td>
+</tr>
+<tr>
+<td>American Express</td>
+<td>カード・決済の大手</td>
+<td>競合 B・E</td>
+<td>還元競争の相手。直近数字は競合原稿で未取得 [未確認]</td>
+<td>競合</td>
+</tr>
+<tr>
+<td>Marqeta</td>
+<td>カード発行・処理の基盤会社</td>
+<td>競合 F</td>
+<td>Q3'26 処理額 $126.5B。処理特化型で、コアと銀行の後ろ盾は持たない</td>
+<td>競合、見立て</td>
+</tr>
+<tr>
+<td>Visa（Pismo）</td>
+<td>国際カード網。Pismo は傘下の基盤会社</td>
+<td>競合 F</td>
+<td>Pismo は処理＋コアのフルスタックで Tech Solutions に最も近い競合。販売網は Visa が上</td>
+<td>競合</td>
+</tr>
+<tr>
+<td>FIS</td>
+<td>銀行基盤のレガシー大手</td>
+<td>競合 F</td>
+<td>Q3'26 売上 $3.5B。置き換え需要の源泉</td>
+<td>競合</td>
+</tr>
+<tr>
+<td>Fiserv</td>
+<td>銀行基盤のレガシー大手</td>
+<td>競合 F</td>
+<td>Q3'26 売上 $5.20B。同上</td>
+<td>競合</td>
+</tr>
+<tr>
+<td>Stripe</td>
+<td>決済インフラ会社</td>
+<td>競合 F（隣接）</td>
+<td>銀行機能への拡張で Tech と重なり始める</td>
+<td>競合</td>
+</tr>
+<tr>
+<td>Adyen</td>
+<td>決済インフラ会社（欧州発）</td>
+<td>競合 F（隣接）</td>
+<td>同上</td>
+<td>競合</td>
+</tr>
+</tbody>
+</table>
+<h2>8. 買収打診（不成立）</h2>
+<table>
+<thead>
+<tr>
+<th>会社名</th>
+<th>何の会社か</th>
+<th>関係</th>
+<th>要点</th>
+<th>登場ページ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Column</td>
+<td>銀行インフラ（BaaS）の会社</td>
+<td>買収打診・不成立</td>
+<td>2025年に SoFi が $6B 規模の買収を打診し、2026年初めに協議終了と Forbes が報道（2026-06-16）[二次出典]。Tech を融資から分散させる狙いとされる</td>
+<td>商品、競合、見立て</td>
+</tr>
+</tbody>
+</table>
+<h2>9. スタジアム関係</h2>
+<p>SoFi Stadium（Inglewood、1001 S. Stadium Drive）。SoFi は所有者ではなく命名権の買い手。</p>
+<table>
+<thead>
+<tr>
+<th>会社名・組織</th>
+<th>何か</th>
+<th>関係</th>
+<th>要点</th>
+<th>登場ページ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Los Angeles Rams</td>
+<td>NFL チーム</td>
+<td>命名権の相手方＋公式パートナー</td>
+<td>ホームチームの1つ。Super Bowl LVI（2022-02）で地元優勝</td>
+<td>スタ</td>
+</tr>
+<tr>
+<td>Los Angeles Chargers</td>
+<td>NFL チーム</td>
+<td>同上</td>
+<td>ホームチームの1つ</td>
+<td>スタ</td>
+</tr>
+<tr>
+<td>Hollywood Park Land Company（Stan Kroenke 側）</td>
+<td>スタジアムの所有・開発主体</td>
+<td>命名権の売り手</td>
+<td>SoFi は所有していない。命名権＋関連の支払い総額は $625M（2020〜2040、SEC 書類ベース）</td>
+<td>スタ</td>
+</tr>
+<tr>
+<td>American Airlines</td>
+<td>航空会社</td>
+<td>会場スポンサー</td>
+<td>最初の公式パートナー（2019年、10年 $90M と報道）。広場の名前が American Airlines Plaza</td>
+<td>スタ</td>
+</tr>
+<tr>
+<td>PepsiCo</td>
+<td>飲料・食品大手</td>
+<td>会場スポンサー</td>
+<td>清涼飲料とスナックの独占パートナー（創設パートナー）</td>
+<td>スタ</td>
+</tr>
+<tr>
+<td>Samsung</td>
+<td>電子機器大手</td>
+<td>設備の納入</td>
+<td>Infinity Screen（約70,000平方フィートの両面オーバル映像装置）の製作者</td>
+<td>スタ</td>
+</tr>
+<tr>
+<td>YouTube（Google）</td>
+<td>動画プラットフォーム</td>
+<td>併設施設の命名権</td>
+<td>YouTube Theater（6,000席）が敷地内に併設</td>
+<td>スタ</td>
+</tr>
+</tbody>
+</table>
+<p>その他スポンサー： Pechanga、Google Cloud、Cisco、Verizon、Visit Rwanda 等 [各社の契約額は未確認]。スポーツ・メディアの提携先として Notre Dame Athletics、CMA Fest もある（提携原稿）。</p>
+<h2>10. 出資者・上場の相手</h2>
+<table>
+<thead>
+<tr>
+<th>会社名</th>
+<th>何の会社か</th>
+<th>関係</th>
+<th>要点</th>
+<th>登場ページ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SoftBank Group</td>
+<td>投資 holding 大手</td>
+<td>出資者（歴史的）</td>
+<td>Series E $1B を主導（2015-09）。当時のフィンテックで最大級の単一調達</td>
+<td>歴史</td>
+</tr>
+<tr>
+<td>Silver Lake</td>
+<td>テクノロジー投資ファンド</td>
+<td>出資者（歴史的）</td>
+<td>Series F $500M を主導（2017-02）</td>
+<td>歴史</td>
+</tr>
+<tr>
+<td>Third Point</td>
+<td>ヘッジファンド</td>
+<td>出資者（歴史的）</td>
+<td>Series D $200M を主導（2015-02）</td>
+<td>歴史</td>
+</tr>
+<tr>
+<td>Discovery Capital</td>
+<td>投資ファンド</td>
+<td>出資者（歴史的）</td>
+<td>Series C $80M を主導（2014-04）</td>
+<td>歴史</td>
+</tr>
+<tr>
+<td>Renren</td>
+<td>中国の SNS・投資会社</td>
+<td>出資者（歴史的）</td>
+<td>Series B 約$77M（2012）に参加</td>
+<td>歴史</td>
+</tr>
+<tr>
+<td>Social Capital Hedosophia V</td>
+<td>Chamath Palihapitiya 系の SPAC</td>
+<td>上場の相手</td>
+<td>SPAC 合併で上場（2021-05-28 合併完了、評価額 約$8.65B、調達 約$2.4B）。Nasdaq: SOFI</td>
+<td>歴史</td>
+</tr>
+</tbody>
+</table>
+<h2>11. その他の提携</h2>
+<table>
+<thead>
+<tr>
+<th>会社名・人物</th>
+<th>何か</th>
+<th>関係</th>
+<th>要点</th>
+<th>登場ページ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Spring EQ</td>
+<td>住宅持分ローンの専門会社</td>
+<td>提携（組成経由）</td>
+<td>HELOC の一部は Spring EQ 経由</td>
+<td>商品</td>
+</tr>
+<tr>
+<td>Vivian Tu</td>
+<td>金融教育のインフルエンサー</td>
+<td>提携（教育）</td>
+<td>金融教育コンテンツでの協働</td>
+<td>提携</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>12. 関係の図 — 設計案</h2>
+<p>文章でなく図で関係を見せるための仕様。実装は HTML＋自作 SVG、黒基調・サンセリフ、スクロール連動の描画アニメーション（既存サイトの作法に合わせる）。</p>
+<h3>図A：全体マップ（中心放射型）</h3>
+<ul>
+<li>中心に SoFi の箱を置く。周囲に円環を2重に引く。内側の環＝商売が直接つながる相手（被買収・顧客・提携・LPB）、外側の環＝競合と出資者。</li>
+<li>配置は時計回りで分類ごとに固める：上＝被買収（体の一部）、右上＝Tech 顧客、右＝決済・投資の提携、右下＝LPB、下＝スタジアム、左下＝出資者、左＝競合。</li>
+<li>線の種類で関係を表す：実線＝お金が流れる関係（提携・顧客・LPB）、二重線＝所有（被買収）、破線＝競合、点線＝歴史的関係（出資者・過去の顧客）。</li>
+<li>線の色は関係の種類で分ける：提携＝ティール、顧客＝青、LPB＝緑、被買収＝白（太線）、競合＝赤系、出資＝グレー。色だけに頼らず線種も変える。</li>
+<li>各社の箱は小さく、社名＋一言（例「Chime｜元顧客・競合」）だけ。中身は下の表とエンティティカードに任せ、図は全体像専用にする。</li>
+<li>複合関係（Chime、Robinhood、Dave）は線を2本引く。ここが見どころなので、図の注記で明示する。</li>
+<li>動き： スクロールで中心から線が伸び、箱が順に現れる。ホバー／タップでその会社の線だけが太くなり、他の線が薄くなる。</li>
+</ul>
+<h3>図B：分類別の小図（ページごとに切り出す）</h3>
+<ul>
+<li>全体マップをそのまま各ページで使い回さず、ページの話題に合わせて部分図を切り出す。</li>
+<li>商品ページ： 「商売の地図」（3本柱＋各柱の主な相手）を横長の帯図に。</li>
+<li>提携ページ： 図Aの提携・顧客・LPB 部分だけを拡大した図。</li>
+<li>競合ページ： 競合原稿の図1（分類マップ、2軸散布）と併用。関係マップ側は「競合であり顧客でもある」線だけを抜いた小図。</li>
+<li>信用ページ： LPB の金の流れ図（借り手→SoFi→買い手→再証券化）に Fortress・Blue Owl 等の実名を入れる。</li>
+<li>スタジアムページ： 図でなく場所の地図（OSM 埋め込み）が主役。関係図は命名権の相手関係だけの小さな図。</li>
+</ul>
+<h3>表の使い方</h3>
+<ul>
+<li>このファイルの表がそのまま「エンティティ一覧表」になる。HTML では関係の種類で絞り込みできる表にし、社名を押すと下のカードが開く形にする。</li>
+<li>カードの項目は固定： 何の会社か／関係の種類／要点（数字・時点）／登場ページへのリンク。カード同士は「同じ分類の会社」への横リンクを付ける。</li>
+</ul>
+<h3>まだ足りないもの</h3>
+<ul>
+<li>Tech 顧客の公開19社の残り11社（原稿で名前が確認できたのは8社＋Orbi）。KB 14 の正本で補う。</li>
+<li>LPB の2026年新規3社（社名未公表。公表されたら追加）。</li>
+<li>機関投資家の保有（大量保有報告）はこのマップの対象外。投資家ページ側で扱う。</li>
+<li>各社の概要は1〜2行に絞った。深掘りは各社の登場ページ側で行う。</li>
+</ul>
+<h2>主な出典</h2>
+<ul>
+<li>提携： SoFi 発表（LPB $3.6B、2026）https://investors.sofi.com/news/news-details/2026/SoFi-Expands-Loan-Platform-Business-with-Multiple-New-Agreements-Totaling-Over-3-6-Billion/default.aspx ／ Mastercard 発表（2026-03-03）／ Payward 発表（2026-09-03）https://www.payward.com/press-release/sofi-payward-partnership ／ Lightspark 発表（2025-08-19）https://www.lightspark.com/news/lightspark/sofi-lightspark-announcement ／ Business Wire（2025-07-08、Cashmere・Fundrise・Liberty Street）</li>
+<li>競合の数字： 各社 Q3'26 決算と競合原稿 §7 の出典一覧（SEC 提出資料・OCC 決定書等、確認日 2026-12-17）</li>
+<li>スタジアム： SBJ（2019-09-16、2021-06-11、SEC 書類ベース $625M）／ Rams 公式（PepsiCo）</li>
+<li>歴史・買収： partners-stadium-history-rewrite.md 第3部と history-rewrite.md §5 の出典</li>
+<li>その他は各原稿（products-rewrite.md、credit-rewrite.md）の出典欄に準ずる</li>
+</ul>
+  </div>
+</div>
+    </main>
+    <footer class="footer">
+      <div class="inner">
+        <p><strong>SOFI MAXIMUM</strong> — SoFi Technologies（SOFI）の業績・事業・人を、一次資料の数字で整理したサイト。資料時点 2026-12-17。</p>
+        <p>写真のクレジットは<a href="sources.html#credits">出典ページ</a>にあります。</p>
+      </div>
+    </footer>
+  </div>
+
+  <script src="js/site.js"></script>
+</body>
+</html>
