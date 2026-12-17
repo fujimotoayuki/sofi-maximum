@@ -9,6 +9,8 @@
 |---|---|---|
 | Form 4（インサイダー売買） | 81 | 生データは _form4_2026.json |
 | Form 144（売却予定の届出） | 37 | 直近: 2026-12-15付けで役員5人が計142,390株（約$1.74M）の売却予定を届出（EDGAR。Pinto 12,208、Rishel 43,019、Schuppenhauer 3,411、Keough 68,049、Lavet 15,703。すべて制限株の権利確定分。MarketBeatは4人・126,687株と集計）。例: CTO Jeremy Rishel 43,019株、Schuppenhauer 3,411株（一部は納税用）（StockTitan） |
+
+- **2026-12-16 Form 4（8件、RSU権利確定＋納税控除）**: CEO Anthony Noto（12/8 ESPPで1,517.911株を$10.787で取得＋12/14 RSU 345,553株確定・納税控除186,428株@$12.74、保有12,436,979.911株）、CFO Christopher Lapointe（RSU 104,152株確定・納税控除58,980株@$12.74、保有1,915,462株）、ほかKeough・Rishel・Lavet・Pinto・Schuppenhauerの5名（12/15付Form 144と一致する納税売却@$12.222）および取締役Hele（RSU 1,323株確定）。**裁量による市場売却（Code S）は0件**（EDGAR 2026-12-16、https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001818874&type=4 ）。
 | 8-K | 7 | 下の表 |
 | 10-Q / 10-K | 3 / 1 | 10-K 2026-02-17、10-Q 05-07・08-06・11-05 |
 | DEF 14A / DEFA14A / ARS | 1 / 2 / 1 | 委任状 2026-04-30 |
