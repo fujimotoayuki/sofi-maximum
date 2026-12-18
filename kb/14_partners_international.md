@@ -1,6 +1,6 @@
 # 14 パートナーと海外事業（Partners & International）
 
-最終更新: 2026-12-16（JST）
+最終更新: 2026-12-19（JST）
 
 ## 1. LPB（ローン・プラットフォーム事業）のパートナー
 | パートナー | 規模 | 時期 |
@@ -14,6 +14,7 @@
 - リスク: プライベートクレジット市場が引き締まれば、LPBの需要が減る。
 
 ## 2. 技術と決済のパートナー
+- **EDX Markets**（2026-12-18発表）: 機関投資家専用デジタル資産取引所・清算機関。SoFi Big Business Banking顧客（SENによる24/7決済）、SoFiUSD（SOFID）上場・担保・日次清算、SoFi Earn（SOFIE）機関投資家ローンチパートナー、SoFi暗号資産取引の流動性プロバイダー（出典: https://edxmarkets.com/edx-markets-partners-with-sofi-to-list-sofiusd/ ）。
 - **Mastercard**: SoFiUSDを使った決済の検証（settlement）。
 - **Payward/Kraken**: 暗号資産のインフラ（報道ベース。契約の範囲は要確認）。
 - Capitalize（401(k)の移管）、CAZ Investments と AngelList（オルタナティブ投資）。

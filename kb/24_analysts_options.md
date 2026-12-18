@@ -1,6 +1,6 @@
 # 24 アナリストの目標株価・オプション・個人投資家の温度感
 
-最終更新: 2026-12-17（JST、第3版で新規作成）。作成: Grok Bot。数字はすべて出典URLと日付つき。取得日は特記なければ2026-12-17（JST）。
+最終更新: 2026-12-19（JST、第3版で新規作成）。作成: Grok Bot。数字はすべて出典URLと日付つき。取得日は特記なければ2026-12-17（JST）。
 
 ## 1. コンセンサス（2026-12-16時点）
 - MarketBeat: **22人、Hold**（Sell 2／Hold 10／Buy 8／Strong Buy 2）。**平均目標$21.08**（最高$31、最低$15）。終値$11.98に対して+76%（https://www.marketbeat.com/stocks/NASDAQ/SOFI/forecast/ ）。
@@ -11,7 +11,8 @@
 ## 2. 証券会社ごとの直近アクション（MarketBeat、2026年）
 | 日付 | 証券会社（アナリスト） | アクション | 評価 | 目標株価 |
 |---|---|---|---|---|
-| 12-14 | Mizuho（Dan Dolev） | 目標設定 | — | $20.00 |
+| 12-18 | Truist Financial | 引き下げ（2027年FinTech展望） | Hold | $17.00 → $15.00（TipRanks/TheFly 12/18） |
+| 12-14 | Mizuho（Dan Dolev） | 目標引き下げ | Outperform | $22.00 → $20.00 |
 | 12-10 | **Bank of America** | **格上げ** | Underperform → Neutral | **$15.50**（第2版の "$15.50か$16か" は$15.50で確定） |
 | 12-10 | **Morgan Stanley** | 格上げ（MarketBeatの表には未掲載。検索結果とX Newsで確認） | Underweight → Equal-Weight | $15.50 |
 | 11-03 | Truist（Matthew Coad） | 引き上げ | Hold | $16 → $17 |

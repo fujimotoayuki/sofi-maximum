@@ -1,6 +1,6 @@
 # 26 2026年のプレスリリース・公式発表の一覧
 
-最終更新: 2026-12-17（JST、第3版で新規作成）。作成: Grok Bot。数字はすべて出典URLと日付つき。取得日は特記なければ2026-12-17（JST）。
+最終更新: 2026-12-19（JST、第3版で新規作成）。作成: Grok Bot。数字はすべて出典URLと日付つき。取得日は特記なければ2026-12-17（JST）。
 
 出典: IRのRSS https://investors.sofi.com/rss/pressrelease.aspx （直近10件のみ）、SoFi Newsroom https://www.sofi.com/newsroom/ 、StockTitanのニュース一覧 https://www.stocktitan.net/news/SOFI/ 、Business Wire、各報道。IRサイトのAPIは403で取れなかったため、**1〜8月は検索で集めた。漏れがある可能性あり**。
 
@@ -41,5 +41,6 @@
 | 12-03 | **The Banker（FT系）の2026年 Bank of the Year（米国）**に選出 | 受賞 | X News、X @DataDInvesting |
 | 12-11 | Retail Voting Programの案内（DEFA14A） | IR | SEC（22を参照） |
 | 12-15 | THTA（SoFi Enhanced Yield ETF）の月次分配（年率10.00%） | ETF | StockTitan |
+| 12-18 | **EDX Marketsと戦略提携**（Big Business Banking顧客・SEN 24/7決済・SoFiUSD上場/担保/日次清算・SoFi Earn（SOFIE）機関ローンチパートナー・暗号資産流動性提供） | 暗号資産・法人銀行 | https://edxmarkets.com/edx-markets-partners-with-sofi-to-list-sofiusd/ |
 - Newsroomの特集（日付不明）: Vivian Tuの "2027年にやるべき10のお金の行動"、Notre Dame AthleticsでSoFi Creator Lab、SoFi Gives、初の "Smart Money Social Club"。
 - まだ出ていないもの: **Q4'26の電話会議日程のPR**（2026-12-17時点で未発表。例年1月上旬）。
