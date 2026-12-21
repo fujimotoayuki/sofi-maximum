@@ -25,6 +25,7 @@
 - **最大の脅威**: (1) Nubankが米国に参入（ヒスパニック市場、高金利の預金）。(2) ChimeがPrimeと融資で "給与振込先の口座" を奪いに来ている。(3) Galileoと競合するMarqetaや大口顧客の内製化。(4) Robinhoodが銀行のような商品（Gold、カード、退職口座）を拡充。
 
 - **2026-12-16〜17 Robinhoodの動向**: Robinhood Markets（HOOD）が暗号資産カストディ拡大を狙い、米国の**国法信託銀行（National Trust Bank）**免許を申請（12/8付届出、Bloomberg 2026-12-16 https://www.bloomberg.com/news/articles/2026-12-16/robinhood-applies-to-become-a-national-trust-bank-in-the-us ）。一般預金・融資を含むフル国法銀行免許を持つSoFiとは範囲が異なるが、暗号資産×銀行領域で接近。
+- **2026-12-19 Chimeの動向**: Chime Financial（CHYM）が$590MのStride Bank買収完了を前に、Intuit財務幹部のAdam Meister氏を新CFOに任命（2027年1月20日就任、Dealroom News 2026-12-19 https://dealroom.co/news/183449-chime-names-intuit-s-meister-cfo-ahead-of-590m-bank-deal/ ）。パートナー銀行依存から自前の銀行免許取得へ移行する体制強化で、SoFiのフル銀行モデルに接近。
 - **SoFiの守り**: 銀行免許による安い資金調達（預金$51.3B）、組成から販売まで（LPB）を一社でこなせること、商品の幅（FSPL）。
 - 調べ残し: 各社の時価総額、PER、P/TBV、PSR。Ally・COF・LCの2026年Q3の数字。
 
