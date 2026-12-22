@@ -1,16 +1,16 @@
 # 27 商品の公式金利・条件（sofi.comで確認、確認日つき）
 
-最終更新: 2026-12-17（JST、第3版で新規作成）。作成: Grok Bot。数字はすべて出典URLと日付つき。取得日は特記なければ2026-12-17（JST）。
+最終更新: 2026-12-23（JST、2026-12-22効力の普通預金APY引き上げを反映：SoFi Plus 5.00%・基本3.50%）。作成: Grok Bot。数字はすべて出典URLと日付つき。
 
 > sofi.comの各ページ（2026-12-17 JSTに取得）の注記・料率表から抜き出した。**金利は変動するので、必ず確認日と一緒に使う**。sofi.comの一部ページ（個人ローン、クレジットカード）はJavaScriptで描画されるため本文が取れず、比較サイトの数字で補った（出典を明記）。
 
-## A. 預金（SoFi Checking and Savings）— 料率表は "Rates Effective as of: October 20, 2026"
+## A. 預金（SoFi Checking and Savings）— 料率表は "Rates Effective as of: December 22, 2026"
 | 項目 | 条件 | 出典 |
 |---|---|---|
 | 当座（Checking）APY | **0.50%**（金利0.49886%） | https://www.sofi.com/legal/banking-rate-sheet/ |
-| 普通預金（Savings）APY 基本 | **3.30%**（給与振込などのEligible Direct Deposit、または$5,000以上のQualifying Depositsがある人。金利3.25112%） | 同上、https://www.sofi.com/banking/ |
+| 普通預金（Savings）APY 基本 | **3.50%**（2026-12-22に3.30%から+20bp引き上げ。給与振込などのEligible Direct Deposit、または$5,000以上のQualifying Depositsがある人。金利3.44508%。条件なし通常は0.80%） | https://www.sofi.com/legal/banking-rate-sheet/ （2026-12-22効力）、https://www.sofi.com/banking/high-yield-savings-account/savings-account-interest-rates-apy/ |
 | 新規会員のAPYブースト | **+1.10%で最大4.40%**。最長6か月。プロモ期間は**2026-10-20 15:00 ET〜2027-12-31**。SoFi Plusの4.70%とは併用不可 | https://www.sofi.com/banking/ （第2版の "0.90%か1.10%か" は**1.10%で確定**） |
-| SoFi Plus会員の普通預金 | **$20,000までAPY 4.70%**（金利4.60169%）、超過分3.30%。共同口座だけの場合は$40,000まで4.70% | 料率表 |
+| SoFi Plus会員の普通預金 | **$20,000までAPY 5.00%**（2026-12-22に4.70%から+30bp引き上げ。金利4.88895%）、超過分3.50%。共同口座だけで双方Plusの場合は$40,000まで5.00% | 料率表（2026-12-22効力）、@SoFi（https://x.com/SoFi/status/2135412978036162651 ） |
 | 給与振込ボーナス | 最初の振込から25日間の合計額で決まる: $1,000〜$4,999.99 → $50、**$5,000以上 → $400** | https://www.sofi.com/banking/ |
 | FDIC保険 | SoFi Insured Deposit Programで**最大$3M** | 同上 |
 | ATM | Allpointの55,000台以上が無料 | 同上 |
